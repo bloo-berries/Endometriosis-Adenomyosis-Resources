@@ -2,7 +2,7 @@
 title: Medications
 description: Comprehensive comparison of medications used to treat Endometriosis and adenomyosis
 date: 2025-06-01
-lastmod: 2025-06-01
+lastmod: 2026-11-14
 tags: ["medications", "treatment", "hormones", "pain management"]
 keywords: ["medications", "Endometriosis treatment", "hormonal therapy", "pain management", "GnRH", "progestins"]
 ---
@@ -14,9 +14,11 @@ keywords: ["medications", "Endometriosis treatment", "hormonal therapy", "pain m
 A comprehensive comparison of medications commonly used in the management of Endometriosis and Adenomyosis. **Always consult your healthcare provider before starting, stopping, or changing any medication.**
 
 <details>
-<summary>Hormonal Treatments (10 medications)</summary>
+<summary>Hormonal Treatments (11 medications)</summary>
 
 Hormonal therapies reduce estrogen levels or counteract its effects, slowing Endometriosis growth and reducing symptoms.
+
+**Note:** GnRH agonists and antagonists that fully suppress estrogen (inducing medical menopause) are generally reserved for severe or advanced cases - such as thoracic endometriosis, bowel/bladder involvement, or when other treatments have failed - due to significant side effects including bone density loss.
 
 | Name | Type | Mechanism | Common Side Effects |
 |---|---|---|---|
@@ -27,6 +29,7 @@ Hormonal therapies reduce estrogen levels or counteract its effects, slowing End
 | Dienogest (Visanne) | Progestin (oral) | Directly suppresses endometriotic tissue | Headache, irregular bleeding, mood changes |
 | Elagolix (Orilissa) | GnRH antagonist (oral) | Partially suppresses estrogen | Hot flashes, night sweats, bone density loss |
 | Relugolix combo (Myfembree) | GnRH antagonist + add-back | Suppresses estrogen with hormonal add-back | Hot flashes, mood changes (milder with add-back) |
+| Linzagolix (Yselty) | GnRH antagonist (oral) | Dose-dependent estrogen suppression with optional add-back | Hot flashes, headache, mood changes. *EU/UK approved; not FDA-approved* |
 | Leuprolide (Lupron) | GnRH agonist (injection) | Suppresses estrogen (medical menopause) | Hot flashes, bone loss, mood changes, joint pain |
 | Nafarelin (Synarel) | GnRH agonist (nasal spray) | Suppresses estrogen production | Hot flashes, nasal irritation, headache |
 | Danazol | Androgenic steroid | Creates high-androgen environment | Weight gain, acne, voice deepening (rarely used) |

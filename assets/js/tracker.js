@@ -15,6 +15,10 @@
 
     var MOODS = ['Great', 'Good', 'Okay', 'Bad', 'Terrible'];
 
+    function esc(s) {
+        return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
     function openDB(cb) {
         if (db) return cb(db);
         var req = indexedDB.open(DB_NAME, 1);
@@ -64,8 +68,8 @@
         var html = '<div class="tracker-form">' +
             '<h3>Log Entry</h3>' +
             '<label class="tracker-label">Date<input type="date" id="tracker-date" value="' + today + '" class="tracker-input"></label>' +
-            '<label class="tracker-label">Pain Level: <span id="pain-val">5</span>/10' +
-            '<input type="range" id="tracker-pain" min="0" max="10" value="5" class="tracker-slider"></label>' +
+            '<label class="tracker-label">Pain Level: <span id="pain-val">-</span>/10' +
+            '<input type="range" id="tracker-pain" min="0" max="10" value="0" class="tracker-slider"></label>' +
             '<fieldset class="tracker-fieldset"><legend>Symptoms</legend><div class="tracker-symptom-grid">';
 
         SYMPTOMS.forEach(function(s) {
@@ -173,12 +177,12 @@
                 if (!entries.length) return;
                 var sorted = entries.slice().sort(function(a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
                 var rows = sorted.map(function(e) {
-                    return '<tr><td>' + e.date + '</td><td>' + e.painLevel + '/10</td><td>' +
-                        (e.mood || '-') + '</td><td>' +
-                        (e.symptoms || []).join(', ') + '</td><td>' +
-                        (e.bleeding || '-') + '</td><td>' +
-                        (e.medications || []).join(', ') + '</td><td>' +
-                        (e.notes || '').replace(/</g, '&lt;') + '</td></tr>';
+                    return '<tr><td>' + esc(e.date) + '</td><td>' + esc(e.painLevel) + '/10</td><td>' +
+                        esc(e.mood || '-') + '</td><td>' +
+                        esc((e.symptoms || []).join(', ')) + '</td><td>' +
+                        esc(e.bleeding || '-') + '</td><td>' +
+                        esc((e.medications || []).join(', ')) + '</td><td>' +
+                        esc(e.notes || '') + '</td></tr>';
                 }).join('');
                 var printWin = window.open('', '_blank');
                 printWin.document.write('<!DOCTYPE html><html><head><title>Symptom Tracker Report</title>' +
@@ -231,9 +235,9 @@
         dates.forEach(function(d) {
             var pct = (byDate[d] / 10) * 100;
             var label = d.slice(5); // MM-DD
-            bars += '<div class="chart-bar-wrap" title="' + d + ': ' + byDate[d] + '/10">' +
+            bars += '<div class="chart-bar-wrap" title="' + esc(d) + ': ' + esc(byDate[d]) + '/10">' +
                 '<div class="chart-bar" style="height:' + pct + '%"></div>' +
-                '<span class="chart-label">' + label + '</span></div>';
+                '<span class="chart-label">' + esc(label) + '</span></div>';
         });
 
         chart.innerHTML = '<div class="chart-container">' + bars + '</div>';
@@ -247,15 +251,15 @@
         entries.slice(0, 20).forEach(function(e) {
             html += '<div class="tracker-entry-card">' +
                 '<div class="tracker-entry-header">' +
-                '<strong>' + e.date + '</strong>' +
-                '<span class="tracker-pain-badge">Pain: ' + e.painLevel + '/10</span>' +
+                '<strong>' + esc(e.date) + '</strong>' +
+                '<span class="tracker-pain-badge">Pain: ' + esc(e.painLevel) + '/10</span>' +
                 '<button class="tracker-delete-btn" data-id="' + e.id + '" aria-label="Delete entry">&times;</button>' +
                 '</div>';
-            if (e.mood) html += '<div class="tracker-entry-detail">Mood: ' + e.mood + '</div>';
-            if (e.symptoms && e.symptoms.length) html += '<div class="tracker-entry-detail">Symptoms: ' + e.symptoms.join(', ') + '</div>';
-            if (e.bleeding) html += '<div class="tracker-entry-detail">Bleeding: ' + e.bleeding + '</div>';
-            if (e.medications && e.medications.length) html += '<div class="tracker-entry-detail">Meds: ' + e.medications.join(', ') + '</div>';
-            if (e.notes) html += '<div class="tracker-entry-detail tracker-entry-notes">' + e.notes + '</div>';
+            if (e.mood) html += '<div class="tracker-entry-detail">Mood: ' + esc(e.mood) + '</div>';
+            if (e.symptoms && e.symptoms.length) html += '<div class="tracker-entry-detail">Symptoms: ' + esc(e.symptoms.join(', ')) + '</div>';
+            if (e.bleeding) html += '<div class="tracker-entry-detail">Bleeding: ' + esc(e.bleeding) + '</div>';
+            if (e.medications && e.medications.length) html += '<div class="tracker-entry-detail">Meds: ' + esc(e.medications.join(', ')) + '</div>';
+            if (e.notes) html += '<div class="tracker-entry-detail tracker-entry-notes">' + esc(e.notes) + '</div>';
             html += '</div>';
         });
 
@@ -264,6 +268,7 @@
         // Delete handlers
         container.querySelectorAll('.tracker-delete-btn').forEach(function(btn) {
             btn.addEventListener('click', function() {
+                if (!confirm('Delete this entry?')) return;
                 var id = parseInt(this.getAttribute('data-id'));
                 deleteEntry(id, loadEntries);
             });

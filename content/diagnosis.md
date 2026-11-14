@@ -2,7 +2,7 @@
 title: "Diagnosis"
 description: "Endometriosis and adenomyosis diagnostic methods, symptom staging, and scientific research findings."
 date: 2025-01-27
-lastmod: 2026-07-02
+lastmod: 2026-11-14
 draft: false
 toc: false
 tags: ["diagnosis", "Endometriosis", "adenomyosis"]
@@ -15,9 +15,11 @@ Endometriosis is a chronic inflammatory condition where tissue similar to the ut
 
 ## Endometriosis Diagnosis
 
-- **Laparoscopy** remains the gold standard for definitive diagnosis
-- **Imaging** (MRI and ultrasound) is used but may miss early or atypical cases
-- **Emerging blood tests** such as [Ziwig Endo Test](https://ziwig.com/en/ziwig-endotest/) and [PromarkerEndo](https://www.proteomics.com.au/wp-content/uploads/PromarkerEndo-Brochure-Nov-2024.pdf) show promise in detecting biomarkers. *Note: performance claims are manufacturer-reported; independent peer-reviewed validation is ongoing.*
+- **Clinical assessment** with a detailed symptom history is the starting point ([ESHRE 2022](https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-Guideline), [ACOG 2026](https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2024/06/endometriosis))
+- **Transvaginal ultrasound (TVUS)** can identify endometriomas and deep infiltrating endometriosis; a normal scan does not rule out the disease
+- **MRI** is used when TVUS is inconclusive or to map deep disease before surgery
+- **Laparoscopy** with histological confirmation remains the gold standard for definitive diagnosis, but current guidelines no longer require surgery to make a clinical diagnosis (ESHRE 2022, NICE, RANZCOG 2025). Surgery is indicated when imaging is inconclusive and symptoms persist, or for simultaneous treatment
+- **Emerging blood tests** such as [Ziwig Endo Test](https://ziwig.com/en/ziwig-endotest/) and [PromarkerEndo](https://www.proteomics.com.au/wp-content/uploads/PromarkerEndo-Brochure-Nov-2024.pdf) show promise in detecting biomarkers. *Note: no biomarker test is currently guideline-endorsed; performance claims are manufacturer-reported and independent peer-reviewed validation is ongoing.*
 
 ### Potential Indicators
 
@@ -28,9 +30,9 @@ Endometriosis is a chronic inflammatory condition where tissue similar to the ut
 
 ## Adenomyosis Diagnosis
 
-- **Pelvic exams and imaging** (MRI or ultrasound) are the primary diagnostic tools
-- **MRI** is the most accurate imaging method
-- Definitive diagnosis requires examination of the uterus post-hysterectomy
+- **Transvaginal ultrasound (TVUS)** is the first-line imaging tool and can reliably identify adenomyosis
+- **MRI** is the most accurate imaging method, especially for confirming diagnosis or pre-surgical mapping
+- Historically, definitive diagnosis required examination of the uterus post-hysterectomy, but current imaging is considered sufficient for clinical diagnosis in most cases
 
 ### Potential Indicators
 

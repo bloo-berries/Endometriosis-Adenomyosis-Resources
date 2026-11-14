@@ -14,14 +14,17 @@ window.appIcons = {
 // Sidebar open/close
 (function() {
     var menuBtn = document.getElementById('topbar-menu');
+    var bottomMenuBtn = document.getElementById('bottomnav-menu');
     var sidebar = document.getElementById('sidebar');
     var backdrop = document.getElementById('sidebar-backdrop');
-    if (!menuBtn || !sidebar) return;
+    if (!sidebar) return;
+
+    var desktopMQ = window.matchMedia('(min-width: 64rem)');
 
     function setOpen(open) {
         sidebar.setAttribute('data-open', open ? 'true' : 'false');
         if (backdrop) backdrop.setAttribute('data-open', open ? 'true' : 'false');
-        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (menuBtn) menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
         document.body.style.overflow = open ? 'hidden' : '';
         if (open) {
             var firstLink = sidebar.querySelector('a, button');
@@ -29,21 +32,22 @@ window.appIcons = {
         }
     }
 
-    menuBtn.addEventListener('click', function() {
+    function toggleSidebar() {
         var isOpen = sidebar.getAttribute('data-open') === 'true';
         setOpen(!isOpen);
-    });
+    }
 
+    if (menuBtn) menuBtn.addEventListener('click', toggleSidebar);
+    if (bottomMenuBtn) bottomMenuBtn.addEventListener('click', toggleSidebar);
     if (backdrop) backdrop.addEventListener('click', function() { setOpen(false); });
 
     document.addEventListener('keydown', function(e) {
         if (e.key === 'Escape' && sidebar.getAttribute('data-open') === 'true') {
             setOpen(false);
-            menuBtn.focus();
+            if (menuBtn) menuBtn.focus();
         }
     });
 
-    var desktopMQ = window.matchMedia('(min-width: 64rem)');
     desktopMQ.addEventListener('change', function() {
         setOpen(false);
     });
@@ -88,40 +92,7 @@ window.appIcons = {
     });
 })();
 
-// Settings panel toggle
-(function() {
-    var btn = document.getElementById('settings-toggle');
-    var panel = document.getElementById('settings-panel');
-    if (!btn || !panel) return;
-
-    function setOpen(open) {
-        if (open) {
-            panel.removeAttribute('hidden');
-        } else {
-            panel.setAttribute('hidden', '');
-        }
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    }
-
-    btn.addEventListener('click', function(e) {
-        e.stopPropagation();
-        var isOpen = !panel.hasAttribute('hidden');
-        setOpen(!isOpen);
-    });
-
-    document.addEventListener('click', function(e) {
-        if (!panel.hasAttribute('hidden') && !panel.contains(e.target) && e.target !== btn) {
-            setOpen(false);
-        }
-    });
-
-    document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && !panel.hasAttribute('hidden')) {
-            setOpen(false);
-            btn.focus();
-        }
-    });
-})();
+// Settings panel removed - lang/theme now directly in topbar
 
 // Notable People carousel scroll arrows
 (function() {

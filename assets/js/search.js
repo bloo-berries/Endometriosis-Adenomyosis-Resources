@@ -16,6 +16,10 @@
 
     var searchIndex = null;
 
+    function esc(s) {
+        return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
     var defaultSuggestions = [
         'endo symptoms',
         'find a specialist',
@@ -86,9 +90,9 @@
             var s = getSuggestion(i);
             var searchSVG = window.appIcons ? window.appIcons.search : '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>';
             return '<button type="button" class="search-suggestion" data-query="' +
-                   s.replace(/"/g, '&quot;') + '">' +
+                   esc(s) + '">' +
                    searchSVG +
-                   '<span>' + s + '</span></button>';
+                   '<span>' + esc(s) + '</span></button>';
         }).join('');
         resultsContainer.innerHTML =
             '<div class="search-suggestions-header" data-i18n="search_suggestions_header">Try searching for…</div>' +
@@ -130,9 +134,9 @@
         resultsContainer.innerHTML = results.map(function(r) {
             var summary = r.page.summary || '';
             if (summary.length > 120) summary = summary.substring(0, 120) + '...';
-            var summaryHtml = summary ? '<span class="search-result-summary">' + summary + '</span>' : '';
-            return '<a class="search-result-item" role="option" href="' + r.page.permalink + '">' +
-                   '<span class="search-result-title">' + r.page.title + '</span>' +
+            var summaryHtml = summary ? '<span class="search-result-summary">' + esc(summary) + '</span>' : '';
+            return '<a class="search-result-item" role="listitem" href="' + esc(r.page.permalink) + '">' +
+                   '<span class="search-result-title">' + esc(r.page.title) + '</span>' +
                    summaryHtml +
                    '</a>';
         }).join('');

@@ -10,6 +10,10 @@
         return window.__ti18n ? window.__ti18n(key, fallback) : fallback;
     }
 
+    function esc(s) {
+        return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
     var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
     // ── Build reusable modal shell (hidden) ─────────────────────────────
@@ -80,10 +84,10 @@
         var avatarHTML = '';
         var img = avatarEl ? avatarEl.querySelector('img') : null;
         if (img) {
-            avatarHTML = '<img src="' + img.src + '" alt="' + (img.alt || name) + '">';
+            avatarHTML = '<img src="' + esc(img.src) + '" alt="' + esc(img.alt || name) + '">';
         } else if (avatarEl) {
             avatarHTML = '<span class="person-modal-initials">' +
-                avatarEl.textContent.trim() + '</span>';
+                esc(avatarEl.textContent.trim()) + '</span>';
         }
 
         // Copy the computed gradient from the card avatar for initials
@@ -95,13 +99,13 @@
 
         body.innerHTML =
             '<div class="person-modal-avatar"' + avatarStyle + '>' + avatarHTML + '</div>' +
-            '<h2 id="person-modal-name" class="person-modal-name">' + name + '</h2>' +
-            (role ? '<p class="person-modal-role">' + role + '</p>' : '') +
-            (condition ? '<span class="person-modal-condition">' + condition + '</span>' : '') +
-            (bio ? '<p class="person-modal-bio">' + bio + '</p>' : '') +
-            (detail ? '<p class="person-modal-detail">' + detail + '</p>' : '') +
-            (wiki ? '<a class="person-modal-wiki" href="' + wiki + '" target="_blank" rel="noopener noreferrer">Wikipedia \u2197</a>' : '') +
-            (link ? '<a class="person-modal-wiki" href="' + link + '" target="_blank" rel="noopener noreferrer">' + t('read_more', 'Read more') + ' \u2197</a>' : '');
+            '<h2 id="person-modal-name" class="person-modal-name">' + esc(name) + '</h2>' +
+            (role ? '<p class="person-modal-role">' + esc(role) + '</p>' : '') +
+            (condition ? '<span class="person-modal-condition">' + esc(condition) + '</span>' : '') +
+            (bio ? '<p class="person-modal-bio">' + esc(bio) + '</p>' : '') +
+            (detail ? '<p class="person-modal-detail">' + esc(detail) + '</p>' : '') +
+            (wiki ? '<a class="person-modal-wiki" href="' + esc(wiki) + '" target="_blank" rel="noopener noreferrer">Wikipedia \u2197</a>' : '') +
+            (link ? '<a class="person-modal-wiki" href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">' + t('read_more', 'Read more') + ' \u2197</a>' : '');
 
         backdrop.removeAttribute('hidden');
         document.body.style.overflow = 'hidden';

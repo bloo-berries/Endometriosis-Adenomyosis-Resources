@@ -1,13 +1,15 @@
-<style>.topbar-home { display: none; }</style>
 <!--
   home.html - Home page
   Block order:
-    1. Hero
-    2. Notable People (carousel)
-    3. Quiz + Key Statistics
-    4. Watch & Learn (featured videos)
-    5. Reality of Endo + Myths (side by side)
-    6. Help CTA
+    1. Hero (with 4 CTAs)
+    2. Stories (Notable People + In Memory)
+    3. Key facts (compact stats row)
+    4. Journey cards (3 pathways)
+    5. Tools (Quiz, Tracker, Surgery Costs, Take Action)
+    6. Myths vs. Facts
+    7. Watch & Learn
+    8. Infographic carousel
+    9. About strip
 -->
 
 <!-- 1. Hero -->
@@ -15,139 +17,160 @@
   <h1 id="hero-headline" class="home-hero-headline">
     <span class="home-hero-mark">1 in 7</span> <span data-i18n="home_hero_headline">women live with Endometriosis.<br>Here's where to start.</span>
   </h1>
-  <p class="home-hero-sub" data-i18n="home_hero_sub">
-    It takes an average of 10 years to get a diagnosis.
+  <p class="home-hero-sub">
+    <span data-i18n="home_hero_sub">It takes an average of 10 years to get a diagnosis.</span><a href="https://www.aihw.gov.au/reports/chronic-disease/endometriosis-in-australia" class="home-hero-asterisk" target="_blank" rel="noopener noreferrer" title="AIHW 2019; global figure ~10% (WHO)">*</a>
   </p>
   <div class="home-hero-actions">
-    <a href="{{CONTENT_BASE}}quiz/" class="home-hero-cta-primary" data-i18n="home_hero_cta_primary">
+    <a href="{{CONTENT_BASE}}quiz/" class="btn btn-primary" data-i18n="home_hero_cta_primary">
       Take the symptom quiz
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
     </a>
-    <a href="{{CONTENT_BASE}}treatments/" class="home-hero-cta-secondary" data-i18n="home_hero_cta_secondary">
+    <a href="{{CONTENT_BASE}}treatments/" class="btn btn-text" data-i18n="home_hero_cta_secondary">
       I'm already diagnosed
     </a>
-    <a href="{{CONTENT_BASE}}endometriosis/" class="home-hero-cta-secondary" data-i18n="home_hero_cta_tertiary">
+    <a href="{{CONTENT_BASE}}endometriosis/" class="btn btn-text" data-i18n="home_hero_cta_learn">
       Learn about Endo
     </a>
-    <a href="{{CONTENT_BASE}}surgery-costs/" class="home-hero-cta-secondary" data-i18n="home_hero_cta_surgery">
+    <a href="{{CONTENT_BASE}}surgery-costs/" class="btn btn-text" data-i18n="home_hero_cta_costs">
       Surgical Costs
     </a>
   </div>
 </section>
 
-<!-- 2. Notable People (stories-style strip) -->
+<!-- 2. Stories (Notable People) -->
 <section class="home-people" aria-labelledby="people-heading">
   <div class="home-people-header">
     <a href="{{CONTENT_BASE}}notable-people/" id="people-heading" class="home-people-title" data-i18n="home_people_heading">Notable people with Endometriosis</a>
     <a href="{{CONTENT_BASE}}notable-people/" class="home-people-all" data-i18n="home_people_see_all">See all</a>
   </div>
-  <div class="home-people-strip">
+  <div class="home-people-scroll">
+    <button class="home-people-prev" aria-label="Scroll left">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <div class="home-people-track">
     <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Daisy Ridley's biography" data-i18n-aria="person_daisy_ridley_aria" data-bio="British actress known for the Star Wars sequel trilogy." data-detail="Had her first laparoscopy at age 15 and was diagnosed with Endometriosis, which she has discussed in multiple interviews." data-i18n-bio="person_daisy_ridley_bio" data-i18n-detail="person_daisy_ridley_detail">
       <div class="person-avatar"><img src="{{BASE_URL}}images/people/Daisy-Ridley.webp" alt="Daisy Ridley" loading="lazy" width="120" height="120" sizes="120px"></div>
       <strong class="person-name">Daisy</strong>
       <span class="person-role" hidden data-i18n="person_daisy_ridley_role">Actress, Star Wars</span>
-      <span class="person-condition" hidden data-i18n="person_daisy_ridley_condition">Laparoscopy at 15</span>
     </div>
     <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Padma Lakshmi's biography" data-i18n-aria="person_padma_lakshmi_aria" data-bio="Indian-American TV host, author, and host of Top Chef." data-detail="Has undergone approximately 4 Endometriosis surgeries from 2006 onward, treated by Dr. Tamer Seckin, and co-founded the Endometriosis Foundation of America." data-i18n-bio="person_padma_lakshmi_bio" data-i18n-detail="person_padma_lakshmi_detail">
       <div class="person-avatar"><img src="{{BASE_URL}}images/people/Padma-Lakshmi.webp" alt="Padma Lakshmi" loading="lazy" width="120" height="120" sizes="120px"></div>
       <strong class="person-name">Padma</strong>
       <span class="person-role" hidden data-i18n="person_padma_lakshmi_role">TV Host &amp; Author, Top Chef</span>
-      <span class="person-condition" hidden data-i18n="person_padma_lakshmi_condition">~4 surgeries, from 2006</span>
     </div>
     <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Dolly Parton's biography" data-i18n-aria="person_dolly_parton_aria" data-bio="Legendary American singer-songwriter and philanthropist." data-detail="Underwent a partial hysterectomy in 1982 due to Endometriosis, which she has discussed openly in connection with not having children." data-i18n-bio="person_dolly_parton_bio" data-i18n-detail="person_dolly_parton_detail">
       <div class="person-avatar"><img src="{{BASE_URL}}images/people/Dolly-Parton.webp" alt="Dolly Parton" loading="lazy" width="120" height="120" sizes="120px"></div>
       <strong class="person-name">Dolly</strong>
       <span class="person-role" hidden data-i18n="person_dolly_parton_role">Singer &amp; Songwriter</span>
-      <span class="person-condition" hidden data-i18n="person_dolly_parton_condition">Partial hysterectomy, 1982</span>
     </div>
     <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Cyndi Lauper's biography" data-i18n-aria="person_cyndi_lauper_aria" data-bio="Grammy-winning American singer-songwriter known for Girls Just Want to Have Fun." data-detail="Underwent Endometriosis surgery in her 30s and has spoken about years of undiagnosed chronic pain during her career." data-i18n-bio="person_cyndi_lauper_bio" data-i18n-detail="person_cyndi_lauper_detail">
       <div class="person-avatar"><img src="{{BASE_URL}}images/people/Cyndi-Lauper.webp" alt="Cyndi Lauper" loading="lazy" width="120" height="120" sizes="120px"></div>
       <strong class="person-name">Cyndi</strong>
       <span class="person-role" hidden data-i18n="person_cyndi_lauper_role">Singer &amp; Songwriter</span>
-      <span class="person-condition" hidden data-i18n="person_cyndi_lauper_condition">Surgery in her 30s</span>
     </div>
     <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Chrissy Teigen's biography" data-i18n-aria="person_chrissy_teigen_aria" data-bio="American model, TV personality, and cookbook author." data-detail="Underwent excision surgery for Endometriosis in 2021 and has been open about her experience with chronic pain and fertility challenges." data-i18n-bio="person_chrissy_teigen_bio" data-i18n-detail="person_chrissy_teigen_detail">
       <div class="person-avatar"><img src="{{BASE_URL}}images/people/Chrissy-Teigen.webp" alt="Chrissy Teigen" loading="lazy" width="120" height="120" sizes="120px"></div>
       <strong class="person-name">Chrissy</strong>
       <span class="person-role" hidden data-i18n="person_chrissy_teigen_role">Model &amp; TV Personality</span>
-      <span class="person-condition" hidden data-i18n="person_chrissy_teigen_condition">Excision surgery, 2021</span>
     </div>
     <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Anitta's biography" data-i18n-aria="person_anitta_aria" data-bio="Brazilian pop star and singer-songwriter." data-detail="Underwent Endometriosis surgery in 2022 after 9 years undiagnosed, and has used her global platform to raise awareness, especially in Latin America." data-i18n-bio="person_anitta_bio" data-i18n-detail="person_anitta_detail">
       <div class="person-avatar"><img src="{{BASE_URL}}images/people/Anitta.webp" alt="Anitta" loading="lazy" width="120" height="120" sizes="120px"></div>
       <strong class="person-name">Anitta</strong>
       <span class="person-role" hidden data-i18n="person_anitta_role">Pop Star, Brazil</span>
-      <span class="person-condition" hidden data-i18n="person_anitta_condition">Surgery, 2022 (9 yrs undiagnosed)</span>
     </div>
-    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Njambi Koikai's biography" data-i18n-aria="person_njambi_koikai_aria" data-bio="Kenyan TV and radio presenter (d. 2024)." data-detail="Underwent 20+ surgeries for Stage IV thoracic Endometriosis, including treatment with Dr. Ken Sinervo in Atlanta. She became Kenya&#39;s most prominent endo advocate before her passing." data-i18n-bio="person_njambi_koikai_bio" data-i18n-detail="person_njambi_koikai_detail" data-link="https://www.endofound.org/njambi-koikai-endometriosis-advocate-and-kenyan-media-personality-has-died">
+    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Njambi Koikai's biography" data-i18n-aria="person_njambi_koikai_aria" data-bio="Kenyan TV and radio presenter (d. 2024)." data-detail="Underwent 20+ surgeries for Stage IV thoracic Endometriosis, including treatment with Dr. Ken Sinervo in Atlanta. She became Kenya's most prominent endo advocate before her passing." data-i18n-bio="person_njambi_koikai_bio" data-i18n-detail="person_njambi_koikai_detail" data-link="https://www.endofound.org/njambi-koikai-endometriosis-advocate-and-kenyan-media-personality-has-died">
       <div class="person-avatar"><img src="{{BASE_URL}}images/people/Njambi-Koikai.webp" alt="Njambi Koikai" loading="lazy" width="120" height="120" sizes="120px"></div>
       <strong class="person-name">Njambi</strong>
-      <span class="person-role" hidden data-i18n="person_njambi_koikai_role">TV &amp; Radio Presenter, Kenya (d. 2024)</span>
-      <span class="person-condition" hidden data-i18n="person_njambi_koikai_condition">20+ surgeries, Stage IV thoracic</span>
+      <span class="person-role" hidden data-i18n="person_njambi_koikai_role">TV &amp; Radio Presenter, Kenya</span>
     </div>
-    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Shruti Haasan's biography" data-i18n-aria="person_shruti_haasan_aria" data-bio="Indian actress in Bollywood and South Indian cinema." data-detail="Diagnosed with both PCOS and Endometriosis, she has spoken publicly about managing multiple conditions." data-i18n-bio="person_shruti_haasan_bio" data-i18n-detail="person_shruti_haasan_detail">
+    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Shruti Haasan's biography" data-i18n-aria="person_shruti_haasan_aria" data-bio="Indian actress in Bollywood and South Indian cinema." data-detail="Diagnosed with both PCOS and Endometriosis, she has spoken publicly about managing multiple conditions." data-i18n-bio="person_shruti_haasan_bio" data-i18n-detail="person_shruti_haasan_detail" data-wiki="https://en.wikipedia.org/wiki/Shruti_Haasan">
       <div class="person-avatar"><img src="{{BASE_URL}}images/people/Shruti-Haasan.webp" alt="Shruti Haasan" loading="lazy" width="120" height="120" sizes="120px"></div>
       <strong class="person-name">Shruti</strong>
-      <span class="person-role" hidden data-i18n="person_shruti_haasan_role">Actress, India / Bollywood</span>
-      <span class="person-condition" hidden data-i18n="person_shruti_haasan_condition">Diagnosed (PCOS + endo)</span>
+      <span class="person-role" hidden data-i18n="person_shruti_haasan_role">Actress, Bollywood</span>
     </div>
-    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Janel Parrish's biography" data-i18n-aria="person_janel_parrish_aria" data-bio="American actress known for Pretty Little Liars." data-detail="Underwent two Endometriosis surgeries in 2024-2025 and has been open about her journey with the condition." data-i18n-bio="person_janel_parrish_bio" data-i18n-detail="person_janel_parrish_detail">
+    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Janel Parrish's biography" data-i18n-aria="person_janel_parrish_aria" data-bio="American actress known for Pretty Little Liars." data-detail="Underwent two Endometriosis surgeries in 2024-2025 and has been open about her journey with the condition." data-i18n-bio="person_janel_parrish_bio" data-i18n-detail="person_janel_parrish_detail" data-wiki="https://en.wikipedia.org/wiki/Janel_Parrish">
       <div class="person-avatar"><img src="{{BASE_URL}}images/people/Janel-Parrish.webp" alt="Janel Parrish" loading="lazy" width="120" height="120" sizes="120px"></div>
       <strong class="person-name">Janel</strong>
       <span class="person-role" hidden data-i18n="person_janel_parrish_role">Actress, Pretty Little Liars</span>
-      <span class="person-condition" hidden data-i18n="person_janel_parrish_condition">2 surgeries, 2024-2025</span>
     </div>
-    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Alexa Chung's biography" data-i18n-aria="person_alexa_chung_aria" data-bio="British model, TV presenter, and fashion designer." data-detail="Underwent laparoscopic Endometriosis surgery in 2019 and has spoken about the condition publicly." data-i18n-bio="person_alexa_chung_bio" data-i18n-detail="person_alexa_chung_detail">
-      <div class="person-avatar"><img src="{{BASE_URL}}images/people/Alexa-Chung.webp" alt="Alexa Chung" loading="lazy" width="120" height="120" sizes="120px"></div>
-      <strong class="person-name">Alexa</strong>
-      <span class="person-role" hidden data-i18n="person_alexa_chung_role">Model &amp; TV Presenter</span>
-      <span class="person-condition" hidden data-i18n="person_alexa_chung_condition">Laparoscopic surgery, 2019</span>
     </div>
+    <button class="home-people-next" aria-label="Scroll right">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </div>
+  <div class="home-memorial-link">
+    <a href="{{CONTENT_BASE}}in-memory/" data-i18n="home_memorial_heading">In memory</a> - <span data-i18n="home_memorial_desc">Remembering those whose lives were affected by Endometriosis.</span>
   </div>
 </section>
 
-<!-- 3. Quiz + Key Statistics card -->
-<section class="home-stats-section" aria-labelledby="quiz-stats-heading">
-  <div class="stats-grid" aria-label="Endometriosis statistics" data-i18n="stats_section_label" data-i18n-attr="aria-label">
-    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5425631/" target="_blank" rel="noopener noreferrer" class="stat-link" aria-label="Up to 50% of infertility cases involve Endometriosis, view research source">
+<!-- 3. Key facts (compact stats row) -->
+<section class="home-stats-section" aria-labelledby="stats-heading">
+  <h2 id="stats-heading" class="u-visually-hidden">Key facts</h2>
+  <div class="home-stats-row">
+    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5425631/" target="_blank" rel="noopener noreferrer" class="home-stat">
       <span class="stat-number" data-i18n="stats_infertility_number">50%</span>
       <span class="stat-label" data-i18n="stats_infertility_label">infertility link</span>
     </a>
-    <a href="https://www.bmj.com/content/387/bmj-2023-078797" target="_blank" rel="noopener noreferrer" class="stat-link stat-link--has-tooltip" aria-label="31% increased risk of premature death before age 70, view research source">
+    <a href="https://www.bmj.com/content/387/bmj-2023-078797" target="_blank" rel="noopener noreferrer" class="home-stat">
       <span class="stat-number" data-i18n="stats_mortality_number">31%</span>
       <span class="stat-label" data-i18n="stats_mortality_label">early mortality risk*</span>
-      <span class="stat-tooltip" data-i18n="stats_context">*Mortality risk reflects death before age 70, largely driven by associated conditions. The study authors stress this should not cause alarm - regular monitoring and specialist care matter most.</span>
     </a>
-    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7872926/" target="_blank" rel="noopener noreferrer" class="stat-link" aria-label="Average cost approximately $20,000 per year, view research source">
+    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7872926/" target="_blank" rel="noopener noreferrer" class="home-stat">
       <span class="stat-number" data-i18n="stats_cost_number">~$20k</span>
       <span class="stat-label" data-i18n="stats_cost_label">avg. annual cost</span>
     </a>
-    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8849430/" target="_blank" rel="noopener noreferrer" class="stat-link" aria-label="10 years average time to diagnose, view research source">
+    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8849430/" target="_blank" rel="noopener noreferrer" class="home-stat">
       <span class="stat-number" data-i18n="stats_diagnose_number">10 yrs</span>
       <span class="stat-label" data-i18n="stats_diagnose_label">to diagnose</span>
     </a>
   </div>
 </section>
 
-<!-- 4. Watch & Learn -->
+
+<!-- 6. Myths vs. Facts -->
+<section class="home-closing">
+  <h2 class="home-section-heading" data-i18n="home_myths_heading">Myths vs. Facts</h2>
+  <dl class="myths-list">
+    <div class="myths-list-item">
+      <dt class="myths-myth" data-i18n="home_myth_1">"It's just a bad period"</dt>
+      <dd class="myths-fact" data-i18n="home_fact_1">It's a systemic, inflammatory disease causing chronic pain, organ damage, and infertility.</dd>
+    </div>
+    <div class="myths-list-item">
+      <dt class="myths-myth" data-i18n="home_myth_2">"You're too young to have Endo"</dt>
+      <dd class="myths-fact" data-i18n="home_fact_2">Diagnosed in adolescents as young as 10-11 years old.</dd>
+    </div>
+  </dl>
+  <div class="home-closing-actions">
+    <a href="{{CONTENT_BASE}}education/#myths-facts" class="btn btn-text" data-i18n="home_myths_see_all">
+      See all 8 myths debunked
+    </a>
+    <a href="{{CONTENT_BASE}}take-action/" class="btn btn-text" data-i18n="home_myths_scripts">
+      Get conversation scripts
+    </a>
+  </div>
+</section>
+
+<!-- 7. Watch & Learn -->
 <section class="home-videos" aria-labelledby="videos-heading">
   <h2 id="videos-heading" class="home-section-heading" data-i18n="home_videos_heading">Watch &amp; learn</h2>
   <div class="home-videos-grid">
     <a href="https://www.youtube.com/watch?v=nL91LegtUWk" target="_blank" rel="noopener noreferrer" class="video-card">
       <img src="{{BASE_URL}}images/End-O.webp" alt="End-O: Understanding Endometriosis" loading="lazy">
       <span class="video-card-play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19"/></svg></span>
+      <span class="video-card-title">End-O: Understanding Endometriosis</span>
     </a>
     <a href="https://www.thisisendo.com/watch-this-is-endometriosis" target="_blank" rel="noopener noreferrer" class="video-card">
       <img src="{{BASE_URL}}images/this-is-endometriosis.webp" alt="This Is Endometriosis (BAFTA-winning documentary)" loading="lazy">
       <span class="video-card-play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19"/></svg></span>
+      <span class="video-card-title">This Is Endometriosis (BAFTA-winning)</span>
     </a>
   </div>
 </section>
 
-<!-- 5. The Reality of Endo (2-column: infographics + surgical photos) -->
+<!-- 8. Infographic carousel -->
 <section class="home-reality" aria-labelledby="reality-heading">
   <h2 id="reality-heading" class="home-section-heading" data-i18n="carousel_title">The reality of endo</h2>
   <div class="home-reality-grid">
-    <!-- Left: infographic carousel -->
     <div class="carousel-section home-carousel-full" id="carousel-graphics">
       <div class="carousel-viewport">
         <div class="carousel-track">
@@ -169,7 +192,6 @@
       </div>
     </div>
 
-    <!-- Right: surgical photos carousel with NSFW gate -->
     <div class="carousel-section home-carousel-full" id="carousel-surgical">
       <div class="carousel-nsfw-gate">
         <div class="carousel-nsfw-gate-inner">
@@ -203,83 +225,7 @@
   </div>
 </section>
 
-<!-- 6. Myths + CTAs (closing section) -->
-<section class="home-closing">
-  <h2 class="home-section-heading" data-i18n="home_myths_heading">Myths vs. Facts</h2>
-  <dl class="myths-list">
-    <div class="myths-list-item">
-      <dt class="myths-myth">"It's just a bad period"</dt>
-      <dd class="myths-fact">It's a systemic, inflammatory disease causing chronic pain, organ damage, and infertility.</dd>
-    </div>
-    <div class="myths-list-item">
-      <dt class="myths-myth">"You're too young to have Endo"</dt>
-      <dd class="myths-fact">Diagnosed in adolescents as young as 10&ndash;11 years old.</dd>
-    </div>
-  </dl>
-  <div class="home-closing-actions">
-    <a href="{{CONTENT_BASE}}education/#myths--facts" class="home-closing-link" data-i18n="home_myths_see_all">
-      See all 8 myths debunked &rarr;
-    </a>
-    <a href="{{CONTENT_BASE}}take-action/" class="home-closing-link" data-i18n="home_help_cta">
-      Get conversation scripts &rarr;
-    </a>
-  </div>
-</section>
-
-<!-- 7. In Memory (memorial strip) -->
-<section class="home-memorial" aria-labelledby="memorial-heading">
-  <div class="home-people-header">
-    <a href="{{CONTENT_BASE}}in-memory/" id="memorial-heading" class="home-people-title" data-i18n="home_memorial_heading">In memory</a>
-    <a href="{{CONTENT_BASE}}in-memory/" class="home-people-all" data-i18n="home_memorial_see_all">View all</a>
-  </div>
-  <div class="home-people-strip">
-    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Njambi Koikai's biography" data-i18n-aria="person_njambi_koikai_aria" data-memorial="true" data-bio="Kenyan TV and radio presenter (d. 2024)." data-detail="Underwent 20+ surgeries for Stage IV thoracic Endometriosis, including treatment with Dr. Ken Sinervo in Atlanta. She became Kenya&#39;s most prominent endo advocate before her passing." data-i18n-bio="person_njambi_koikai_bio" data-i18n-detail="person_njambi_koikai_detail" data-link="https://www.endofound.org/njambi-koikai-endometriosis-advocate-and-kenyan-media-personality-has-died">
-      <div class="person-avatar"><img src="{{BASE_URL}}images/people/Njambi-Koikai.webp" alt="Njambi Koikai" loading="lazy" width="120" height="120" sizes="120px"></div>
-      <strong class="person-name">Njambi</strong>
-      <span class="person-role" hidden data-i18n="person_njambi_koikai_role">TV &amp; Radio Presenter, Kenya (d. 2024)</span>
-      <span class="person-condition" hidden data-i18n="person_njambi_koikai_condition">20+ surgeries, Stage IV thoracic</span>
-    </div>
-    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Hilary Mantel's biography" data-i18n-aria="person_hilary_mantel_aria" data-memorial="true" data-bio="British author known for the Wolf Hall trilogy (d. 2022)." data-detail="Underwent a hysterectomy at age 27 for Endometriosis, which she wrote about extensively in her memoir Giving Up the Ghost." data-i18n-bio="person_hilary_mantel_bio" data-i18n-detail="person_hilary_mantel_detail" data-wiki="https://en.wikipedia.org/wiki/Hilary_Mantel">
-      <div class="person-avatar"><img src="{{BASE_URL}}images/people/Hilary-Mantel.webp" alt="Hilary Mantel" loading="lazy" width="120" height="120" sizes="120px"></div>
-      <strong class="person-name">Hilary</strong>
-      <span class="person-role" hidden data-i18n="person_hilary_mantel_role">Author, Wolf Hall</span>
-      <span class="person-condition" hidden data-i18n="person_hilary_mantel_condition">Hysterectomy at 27</span>
-    </div>
-    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Jenneh Rishe's biography" data-i18n-aria="person_jenneh_rishe_aria" data-memorial="true" data-bio="Nurse, founder of The Endometriosis Coalition (d. 2026)." data-detail="Founded The Endometriosis Coalition (The Endo Co) and built a community of over 23,000 followers sharing her journey with Endometriosis, adenomyosis, and dermatomyositis. She died at age 39 from a saddle pulmonary embolism." data-i18n-bio="person_jenneh_rishe_bio" data-i18n-detail="person_jenneh_rishe_detail" data-link="https://www.instagram.com/theendometriosiscoalition/">
-      <div class="person-avatar"><img src="{{BASE_URL}}images/people/jenneh-rishe.webp" alt="Jenneh Rishe" loading="lazy" width="120" height="120" sizes="120px"></div>
-      <strong class="person-name">Jenneh</strong>
-      <span class="person-role" hidden data-i18n="person_jenneh_rishe_role">Nurse &amp; Advocate, The Endo Co</span>
-      <span class="person-condition" hidden data-i18n="person_jenneh_rishe_condition">Endo, adeno, dermatomyositis</span>
-    </div>
-    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Nicola Thyne's biography" data-i18n-aria="person_nicola_thyne_aria" data-memorial="true" data-bio="Former nurse and police officer from Scotland (d. 2024)." data-detail="Suffered from Stage IV Endometriosis with organs attached to her uterine wall. After waiting 15 months for surgery, it was cancelled with an additional 18-month delay. She took her own life in January 2024 at age 35, leaving behind two children." data-i18n-bio="person_nicola_thyne_bio" data-i18n-detail="person_nicola_thyne_detail" data-link="https://news.stv.tv/east-central/family-of-mum-with-endometriosis-who-took-her-own-life-brand-nhs-delays-a-disgrace">
-      <div class="person-avatar"><img src="{{BASE_URL}}images/people/Nicola-Thyne.webp" alt="Nicola Thyne" loading="lazy" width="120" height="120" sizes="120px" style="object-position:30% 20%"></div>
-      <strong class="person-name">Nicola</strong>
-      <span class="person-role" hidden data-i18n="person_nicola_thyne_role">Nurse &amp; Police Officer, Scotland</span>
-      <span class="person-condition" hidden data-i18n="person_nicola_thyne_condition">Stage IV, surgery cancelled</span>
-    </div>
-    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Aubrion Rogers biography" data-i18n-aria="person_aubrion_rogers_aria" data-memorial="true" data-bio="American woman who died during emergency Endometriosis surgery (d. 2022)." data-detail="Diagnosed in 2020 but repeatedly dismissed by doctors. In January 2022, her right ovary burst and she died of cardiac arrest during emergency surgery at age 30." data-i18n-bio="person_aubrion_rogers_bio" data-i18n-detail="person_aubrion_rogers_detail" data-link="https://medium.com/@kristina.kasparian.author/her-name-was-aubrion-64103c78441e">
-      <div class="person-avatar"><img src="{{BASE_URL}}images/people/Aubrion-Rogers.webp" alt="Aubrion Rogers" loading="lazy" width="120" height="120" sizes="120px" style="object-position:right 20%"></div>
-      <strong class="person-name">Aubrion</strong>
-      <span class="person-role" hidden data-i18n="person_aubrion_rogers_role">Endo Advocate, USA</span>
-      <span class="person-condition" hidden data-i18n="person_aubrion_rogers_condition">Died in emergency surgery</span>
-    </div>
-    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Trinity Lillian Graves biography" data-i18n-aria="person_trinity_graves_aria" data-memorial="true" data-bio="Chicago teenager who died by suicide after years of unmanaged Endometriosis pain (d. 2021)." data-detail="Suffered from Endometriosis and adenomyosis for nearly four years, dismissed by 15 doctors. She took her own life at age 18." data-i18n-bio="person_trinity_graves_bio" data-i18n-detail="person_trinity_graves_detail" data-link="https://www.endofound.org/sarah-austin-whose-daughter-committed-suicide-due-to-endometriosis-pain-speaks-out">
-      <div class="person-avatar"><img src="{{BASE_URL}}images/people/Trinity-Lillian-Graves.webp" alt="Trinity Lillian Graves" loading="lazy" width="120" height="120" sizes="120px"></div>
-      <strong class="person-name">Trinity</strong>
-      <span class="person-role" hidden data-i18n="person_trinity_graves_role">Student &amp; Advocate, Chicago</span>
-      <span class="person-condition" hidden data-i18n="person_trinity_graves_condition">Endo + adeno, dismissed by 15 doctors</span>
-    </div>
-    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Emilia Levnadsglad's biography" data-i18n-aria="person_emilia_levnadsglad_aria" data-memorial="true" data-bio="Swedish woman dismissed by 32 doctors before her Endometriosis was taken seriously." data-detail="Sought help from 32 different doctors in Sweden who dismissed her symptoms. Her story was featured in Aftonbladet." data-i18n-bio="person_emilia_levnadsglad_bio" data-i18n-detail="person_emilia_levnadsglad_detail" data-link="https://www.aftonbladet.se/halsa/a/VRG4o3/nonchalerad--av-32-lakare">
-      <div class="person-avatar"><img src="{{BASE_URL}}images/people/Emilia-Levnadsglad.webp" alt="Emilia Levnadsglad" loading="lazy" width="120" height="120" sizes="120px"></div>
-      <strong class="person-name">Emilia</strong>
-      <span class="person-role" hidden data-i18n="person_emilia_levnadsglad_role">Advocate, Sweden</span>
-      <span class="person-condition" hidden data-i18n="person_emilia_levnadsglad_condition">Dismissed by 32 doctors</span>
-    </div>
-    <div class="home-people-card person-card" role="button" tabindex="0" aria-label="View Freya's biography" data-i18n-aria="person_freya_aria" data-memorial="true" data-bio="Young woman who lost her life to Endometriosis." data-detail="Freya was so much more than her death. Remembered by the Endometriosis community for her strength and advocacy." data-i18n-bio="person_freya_bio" data-i18n-detail="person_freya_detail" data-link="https://www.instagram.com/p/DHrNBTLNX19/?img_index=2">
-      <div class="person-avatar"><img src="{{BASE_URL}}images/people/Freya.webp" alt="Freya" loading="lazy" width="120" height="120" sizes="120px"></div>
-      <strong class="person-name">Freya</strong>
-      <span class="person-role" hidden data-i18n="person_freya_role">Remembered by the endo community</span>
-      <span class="person-condition" hidden data-i18n="person_freya_condition">Lost to Endometriosis</span>
-    </div>
-  </div>
+<!-- 9. About strip -->
+<section class="home-about-strip">
+  <p>1in7.info is a free, community-driven resource for Endometriosis and adenomyosis awareness. No ads, no tracking, no third-party requests. <a href="{{CONTENT_BASE}}about/">Learn more about us &rarr;</a></p>
 </section>

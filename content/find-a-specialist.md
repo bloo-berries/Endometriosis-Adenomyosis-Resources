@@ -2,7 +2,7 @@
 title: "Find a Specialist"
 description: "How to find the right endometriosis or adenomyosis specialist, vetted provider directories, diagnostic tools, and AI-enabled platforms."
 date: 2026-07-25
-lastmod: 2026-07-27
+lastmod: 2026-11-14
 draft: false
 toc: false
 tags: ["specialist", "doctor", "healthcare", "diagnosis", "excision", "diagnostic-tools", "AI"]
@@ -37,7 +37,7 @@ These vetted databases help you find Endometriosis and Adenomyosis specialists i
 
 | Quality | Why it matters |
 |---|---|
-| **Excision training** | Excision (cutting out lesions) is the gold standard. Ablation (burning) has higher recurrence rates |
+| **Excision training** | Excision (cutting out lesions) is the gold standard for surgical treatment. Ablation (burning) has higher recurrence rates |
 | **High case volume** | Surgeons who treat Endometriosis regularly have better outcomes |
 | **Multidisciplinary approach** | Complex cases may involve colorectal, urological, or thoracic surgeons |
 | **Willing to listen** | A good specialist takes your symptoms seriously and doesn't dismiss your pain |
@@ -86,6 +86,8 @@ Use these questions when evaluating a new doctor. You can also bring this list t
 
 <details>
 <summary>Diagnostic Tools and Platforms (8 tools)</summary>
+
+*None of these tools are currently guideline-endorsed as standalone diagnostic methods. They show promise but require further independent validation.*
 
 - [Ziwig](https://ziwig.com/en/ziwig-endotest/) -- Saliva test for Endometriosis; diagnosis within days
 - [Qvin](https://qvin.com/) -- Turn menstrual blood into lab reports and personalized health data

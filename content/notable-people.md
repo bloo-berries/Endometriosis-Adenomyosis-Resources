@@ -9,7 +9,7 @@ tags: ["Endometriosis", "notable people", "advocacy", "surgery", "awareness"]
 keywords: ["celebrities with Endometriosis", "famous people Endometriosis", "Endometriosis surgery", "Endometriosis advocacy", "Endometriosis awareness"]
 ---
 
-## Notable People with Endometriosis
+# Notable People with Endometriosis
 
 ## Africa
 

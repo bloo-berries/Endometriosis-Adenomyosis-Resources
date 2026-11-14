@@ -77,7 +77,7 @@ Un gonfiore addominale severo che puo far apparire lo stomaco significativamente
 <details>
 <summary>Come viene diagnosticata l'endometriosi?</summary>
 
-Attraverso la valutazione clinica, l'ecografia transvaginale e la risonanza magnetica. Il gold standard rimane la conferma chirurgica tramite laparoscopia. Consulta [Diagnosi](/diagnosis/) per i metodi attuali e i test emergenti.
+Attraverso la valutazione clinica, l'ecografia transvaginale e la risonanza magnetica. La laparoscopia con conferma istologica rimane il gold standard per la diagnosi definitiva, ma le linee guida attuali non richiedono piu l'intervento chirurgico per effettuare una diagnosi clinica. Consulta [Diagnosi](/diagnosis/) per i metodi attuali e i test emergenti.
 
 </details>
 
@@ -98,7 +98,7 @@ L'ecografia transvaginale puo rilevare l'endometriosi profonda infiltrante e gli
 <details>
 <summary>Esiste un esame del sangue per l'endometriosi?</summary>
 
-Non ancora. Il CA-125 non e sufficientemente specifico. Diversi test promettenti basati su biomarcatori sono in fase di sviluppo. Consulta [Diagnosi](/diagnosis/) per le diagnostiche emergenti.
+Non ancora. Il CA-125 non e sufficientemente specifico e nessun test basato su biomarcatori e attualmente raccomandato dalle linee guida. Diversi test promettenti sono in fase di sviluppo. Consulta [Diagnosi](/diagnosis/) per le diagnostiche emergenti.
 
 </details>
 
@@ -114,7 +114,7 @@ Non esiste una cura, ma i sintomi possono essere gestiti attraverso la chirurgia
 <details>
 <summary>Cos'e la chirurgia escissionale?</summary>
 
-La rimozione completa delle lesioni endometriosiche, incluse le loro radici. Questo e il gold standard, poiche l'ablazione (bruciare la superficie) puo lasciare la malattia in sede.
+La rimozione completa delle lesioni endometriosiche, incluse le loro radici. L'escissione e il gold standard per il trattamento chirurgico, poiche l'ablazione (bruciare la superficie) ha tassi di recidiva piu elevati e puo lasciare la malattia in sede.
 
 </details>
 

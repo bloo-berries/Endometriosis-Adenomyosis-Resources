@@ -2,7 +2,7 @@
 title: Mental Health
 description: Mental health resources, coping strategies, and support for people living with Endometriosis and adenomyosis
 date: 2025-06-01
-lastmod: 2025-06-01
+lastmod: 2026-11-14
 tags: ["mental health", "depression", "anxiety", "chronic pain", "support"]
 keywords: ["mental health", "Endometriosis depression", "chronic pain anxiety", "therapy", "coping strategies"]
 toc: false
@@ -21,7 +21,7 @@ Living with Endometriosis and Adenomyosis affects far more than physical health.
 Research consistently shows that people with Endometriosis experience higher rates of mental health challenges:
 
 <div class="stat-grid">
-<div class="stat-highlight"><span class="stat-number">86%</span><span class="stat-label">experience depression</span></div>
+<div class="stat-highlight"><span class="stat-number">~3x</span><span class="stat-label">higher risk of depression</span></div>
 <div class="stat-highlight"><span class="stat-number">29-87%</span><span class="stat-label">report anxiety</span></div>
 <div class="stat-highlight"><span class="stat-number">7-10 yr</span><span class="stat-label">average diagnostic delay</span></div>
 </div>
@@ -59,16 +59,16 @@ Chronic pain fundamentally alters mood, sleep, and social functioning. Diagnosti
 If you are in crisis or experiencing thoughts of self-harm, please reach out:
 
 <div class="crisis-grid">
-<div class="crisis-card"><div class="crisis-region">USA</div><div class="crisis-name">Crisis Text Line</div><div class="crisis-number">Text HOME to 741741</div></div>
-<div class="crisis-card"><div class="crisis-region">USA</div><div class="crisis-name">988 Suicide & Crisis Lifeline</div><div class="crisis-number">988</div></div>
-<div class="crisis-card"><div class="crisis-region">USA</div><div class="crisis-name">SAMHSA Helpline</div><div class="crisis-number">1-800-662-4357</div></div>
-<div class="crisis-card"><div class="crisis-region">UK</div><div class="crisis-name">Samaritans</div><div class="crisis-number">116 123</div></div>
-<div class="crisis-card"><div class="crisis-region">Australia</div><div class="crisis-name">Lifeline</div><div class="crisis-number">13 11 14</div></div>
-<div class="crisis-card"><div class="crisis-region">Australia</div><div class="crisis-name">Beyond Blue</div><div class="crisis-number">1300 22 4636</div></div>
-<div class="crisis-card"><div class="crisis-region">Canada</div><div class="crisis-name">988 Suicide Crisis Helpline</div><div class="crisis-number">9-8-8</div></div>
-<div class="crisis-card"><div class="crisis-region">New Zealand</div><div class="crisis-name">Need to Talk?</div><div class="crisis-number">1737</div></div>
-<div class="crisis-card"><div class="crisis-region">Ireland</div><div class="crisis-name">Samaritans Ireland</div><div class="crisis-number">116 123</div></div>
-<div class="crisis-card"><div class="crisis-region">India</div><div class="crisis-name">iCall</div><div class="crisis-number">9152987821</div></div>
+<div class="crisis-card"><div class="crisis-region">International</div><div class="crisis-name">Crisis Text Line</div><div class="crisis-number"><a href="sms:741741&body=HOME">Text HOME to 741741</a></div></div>
+<div class="crisis-card"><div class="crisis-region">USA</div><div class="crisis-name">988 Suicide & Crisis Lifeline</div><div class="crisis-number"><a href="tel:988">988</a></div></div>
+<div class="crisis-card"><div class="crisis-region">USA</div><div class="crisis-name">SAMHSA Helpline</div><div class="crisis-number"><a href="tel:+18006624357">1-800-662-4357</a></div></div>
+<div class="crisis-card"><div class="crisis-region">UK</div><div class="crisis-name">Samaritans</div><div class="crisis-number"><a href="tel:116123">116 123</a></div></div>
+<div class="crisis-card"><div class="crisis-region">Australia</div><div class="crisis-name">Lifeline</div><div class="crisis-number"><a href="tel:131114">13 11 14</a></div></div>
+<div class="crisis-card"><div class="crisis-region">Australia</div><div class="crisis-name">Beyond Blue</div><div class="crisis-number"><a href="tel:1300224636">1300 22 4636</a></div></div>
+<div class="crisis-card"><div class="crisis-region">Canada</div><div class="crisis-name">988 Suicide Crisis Helpline</div><div class="crisis-number"><a href="tel:988">9-8-8</a></div></div>
+<div class="crisis-card"><div class="crisis-region">New Zealand</div><div class="crisis-name">Need to Talk?</div><div class="crisis-number"><a href="tel:1737">1737</a></div></div>
+<div class="crisis-card"><div class="crisis-region">Ireland</div><div class="crisis-name">Samaritans Ireland</div><div class="crisis-number"><a href="tel:116123">116 123</a></div></div>
+<div class="crisis-card"><div class="crisis-region">India</div><div class="crisis-name">iCall</div><div class="crisis-number"><a href="tel:+919152987821">9152987821</a></div></div>
 </div>
 
 ## Coping Strategies
@@ -100,7 +100,7 @@ If you are in crisis or experiencing thoughts of self-harm, please reach out:
 </details>
 
 
-<details>
+<details id="caregiver-support">
 <summary>Caregiver Support (6 tips)</summary>
 
 If you are supporting someone with Endometriosis:

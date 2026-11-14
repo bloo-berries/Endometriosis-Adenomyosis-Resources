@@ -110,7 +110,7 @@
             "text-on-deep": "#F5E6D0",
             "surface-warm": "#7D4E6E",
             "accent-warm": "#FFD166",
-            "border-strong": "#C4982A",
+            "border-strong": "#8B6914",
             "shadow-sm": "0 2px 8px rgba(0,0,0,0.2)",
             "shadow-md": "0 4px 16px rgba(0,0,0,0.2)",
             "gradient-warm": "#7D4E6E",
@@ -127,7 +127,7 @@
             "space-xl": "2.5rem",
             "space-section": "clamp(2rem, 5vw, 4rem)",
             "container-padding": "clamp(1rem, 4vw, 2rem)",
-            "text-xs": "clamp(0.75rem, 0.4vw + 0.65rem, 0.85rem)",
+            "text-xs": "clamp(0.875rem, 0.4vw + 0.75rem, 0.9375rem)",
             "text-sm": "clamp(0.875rem, 0.5vw + 0.75rem, 0.95rem)",
             "text-base": "clamp(1rem, 0.5vw + 0.85rem, 1.125rem)",
             "text-lg": "clamp(1.125rem, 0.75vw + 0.9rem, 1.25rem)",
@@ -155,6 +155,7 @@
         "css/carousel.css",
         "css/tracker.css",
         "css/surgery-costs.css",
+        "css/resources.css",
         "css/print.css"
     ],
     "js_files": [

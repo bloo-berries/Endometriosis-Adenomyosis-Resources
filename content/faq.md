@@ -2,13 +2,13 @@
 title: Frequently Asked Questions
 description: Common questions and answers about Endometriosis and adenomyosis
 date: 2025-06-01
-lastmod: 2025-06-01
+lastmod: 2026-11-14
 tags: ["faq", "Endometriosis", "adenomyosis", "questions"]
 keywords: ["faq", "frequently asked questions", "Endometriosis questions", "adenomyosis questions"]
 toc: false
 ---
 
-## Frequently Asked Questions
+# Frequently Asked Questions
 
 Answers to the most common questions about Endometriosis and Adenomyosis.
 
@@ -77,7 +77,7 @@ Severe abdominal bloating that can make the stomach appear significantly larger,
 <details>
 <summary>How is Endometriosis diagnosed?</summary>
 
-Through clinical assessment, transvaginal ultrasound, and MRI. The gold standard remains surgical confirmation via laparoscopy. See [Diagnosis](/diagnosis/) for current methods and emerging tests.
+Through clinical assessment, transvaginal ultrasound, and MRI. Laparoscopy with histological confirmation remains the gold standard for definitive diagnosis, but current guidelines no longer require surgery to make a clinical diagnosis. See [Diagnosis](/diagnosis/) for current methods and emerging tests.
 
 </details>
 
@@ -98,7 +98,7 @@ Transvaginal ultrasound can detect deep infiltrating Endometriosis and endometri
 <details>
 <summary>Is there a blood test for Endometriosis?</summary>
 
-Not yet. CA-125 is not specific enough. Several promising biomarker tests are in development. See [Diagnosis](/diagnosis/) for emerging diagnostics.
+Not yet. CA-125 is not specific enough, and no biomarker test is currently guideline-endorsed. Several promising tests are in development. See [Diagnosis](/diagnosis/) for emerging diagnostics.
 
 </details>
 
@@ -114,7 +114,7 @@ No cure exists, but symptoms can be managed through excision surgery, hormonal t
 <details>
 <summary>What is excision surgery?</summary>
 
-Cutting out Endometriosis lesions completely, including their roots. This is the gold standard, as ablation (burning the surface) may leave disease behind.
+Cutting out Endometriosis lesions completely, including their roots. Excision is the gold standard for surgical treatment, as ablation (burning the surface) has higher recurrence rates and may leave disease behind.
 
 </details>
 

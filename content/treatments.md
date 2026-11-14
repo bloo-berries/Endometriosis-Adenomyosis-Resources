@@ -2,7 +2,7 @@
 title: "Treatments"
 description: "An overview of treatment options for Endometriosis and adenomyosis: surgical, hormonal, non-hormonal, and supportive."
 date: "2026-05-28"
-lastmod: "2026-07-02"
+lastmod: "2026-11-14"
 draft: false
 toc: false
 tags: ["treatment", "medications", "surgery"]
@@ -49,7 +49,7 @@ If your current treatment isn't working after 3-6 months, that's a signal to rev
 | Technique | Key Advantage |
 |---|---|
 | **Hysterectomy** | Definitive treatment for severe cases not responding to other therapies |
-| **Uterine Artery Embolization (UAE)** | Minimally invasive; [92.3% improvement rate](https://blog.nbir.com.au/alternative-to-hysterectomy-for-adenoymosis) |
+| **Uterine Artery Embolization (UAE)** | Minimally invasive; [high symptom improvement rate](https://pmc.ncbi.nlm.nih.gov/articles/PMC8348135/) |
 | **Focal Adenomyoma Excision** | Conservative uterine-sparing removal |
 | **Radiofrequency Ablation** | [68.1% pain reduction](https://pmc.ncbi.nlm.nih.gov/articles/PMC8348135/) with fertility preservation potential |
 | **HIFU** | [Non-surgical ultrasound-based treatment](https://pmc.ncbi.nlm.nih.gov/articles/PMC8348135/) |

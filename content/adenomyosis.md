@@ -2,7 +2,7 @@
 title: "Adenomyosis Resources"
 description: "Adenomyosis guide covering symptoms, diagnosis, treatment options, and specialist resources for this condition affecting the uterine muscular wall."
 date: 2025-01-27
-lastmod: 2026-02-27
+lastmod: 2026-11-14
 draft: false
 toc: false
 tags: ["adenomyosis", "diagnosis", "treatment", "symptoms"]
@@ -20,14 +20,14 @@ Adenomyosis occurs when endometrial tissue grows into the myometrium (muscular w
 
 ### Adenomyosis Symptoms by Type and Stage
 
-| Type/Stage | Severity | Key Symptoms |
-|---|---|---|
-| **Focal** | Mild–Severe | Localized uterine pain; menorrhagia; dysmenorrhea; dyspareunia; pelvic pressure |
-| **Diffuse** | Moderate–Severe | Diffuse uterine pain; severe menorrhagia; chronic pelvic pain; uterine enlargement; anemia; infertility risk |
-| **Stage 1 (Early)** | Mild | Minimal uterine wall infiltration; symptoms mild or absent |
-| **Stage 2 (Moderate)** | Moderate | Heavy painful periods; bloating; discomfort during intercourse |
-| **Stage 3 (Severe)** | Severe | Uterine shape distortion; escalating pain and bleeding |
-| **Stage 4 (Advanced)** | Very Severe | Extensive uterine damage; chronic pelvic pain; intermenstrual bleeding |
+| Category | Type/Stage | Severity | Key Symptoms |
+|---|---|---|---|
+| **By pattern** | **Focal** | Mild-Severe | Localized uterine pain; menorrhagia; dysmenorrhea; dyspareunia; pelvic pressure |
+| | **Diffuse** | Moderate-Severe | Diffuse uterine pain; severe menorrhagia; chronic pelvic pain; uterine enlargement; anemia; infertility risk |
+| **By stage** | **Stage 1 (Early)** | Mild | Minimal uterine wall infiltration; symptoms mild or absent |
+| | **Stage 2 (Moderate)** | Moderate | Heavy painful periods; bloating; discomfort during intercourse |
+| | **Stage 3 (Severe)** | Severe | Uterine shape distortion; escalating pain and bleeding |
+| | **Stage 4 (Advanced)** | Very Severe | Extensive uterine damage; chronic pelvic pain; intermenstrual bleeding |
 
 <details>
 <summary>Medical terms used above</summary>
@@ -44,7 +44,7 @@ Adenomyosis occurs when endometrial tissue grows into the myometrium (muscular w
 - **Pelvic Exam**: May reveal an enlarged, tender uterus
 - **Ultrasound**: Transvaginal ultrasound can detect uterine wall thickening
 - **MRI**: Most accurate imaging method for Adenomyosis diagnosis
-- **Hysterectomy**: Definitive diagnosis requires examination of the uterus post-hysterectomy
+- **Hysterectomy**: Definitive diagnosis requires examination of the uterus post-hysterectomy. Hysterectomy is a treatment option for severe adenomyosis not responding to other therapies, not a diagnostic requirement - current imaging (TVUS and MRI) is sufficient for clinical diagnosis in most cases
 
 ### Potential Indicators
 - [Decidual Casts](https://ispub.com/IJGO/9/1/11420): tissue casts passed during menstruation

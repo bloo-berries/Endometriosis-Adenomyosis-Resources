@@ -1,0 +1,8 @@
+# Cloudflare Pages redirects
+# www -> apex (canonical domain)
+https://www.1in7.info/* https://1in7.info/:splat 301
+
+# Old URL redirects
+/myths/ /education/#myths-facts 301
+/healthcare/ /find-a-specialist/ 301
+# /resources/ now has its own page

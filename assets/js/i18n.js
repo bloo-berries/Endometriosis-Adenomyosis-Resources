@@ -4,6 +4,7 @@
     var pageLang = window.__pageLang || 'en';
     var contentBase = window.__contentBase || '/';
     var baseURL = window.__baseURL || '/';
+    var VALID_LANGS = ['ar','bn','ca','de','el','en','es','fi','fr','ga','hi','is','it','ja','ko','nl','no','pl','pt','ru','sv','sw','tr','uk','vi','zh'];
 
     // Set localStorage to match this page's language (so redirect script works)
     localStorage.setItem('site-language', pageLang);
@@ -70,6 +71,7 @@
     function onPickerChange(e) {
         var newLang = e.target.value;
         if (newLang === pageLang) return;
+        if (VALID_LANGS.indexOf(newLang) === -1) return;
         navigateToLang(newLang);
     }
 

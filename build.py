@@ -453,13 +453,13 @@ def load_translated_pages(cfg, lang, en_pages):
             else:
                 html_content = en_page["html"]
             permalink = content_base if slug == "_index" else f'{content_base}{slug}/'
-            pages[slug] = dict(en_page, html=html_content, permalink=permalink)
+            pages[slug] = dict(en_page, html=html_content, permalink=permalink, _untranslated=True)
     return pages
 
 # ── Build hreflang tags ──
 def build_hreflang_tags(slug, lang, available_langs, cfg):
     """Generate <link rel="alternate" hreflang="..."> tags for SEO."""
-    base = cfg["base_url"]
+    base = cfg.get("canonical_url", cfg["base_url"])
     tags = []
     # English (default)
     en_url = base if slug == "_index" else f'{base}{slug}/'
@@ -607,7 +607,7 @@ LANG_OPTIONS = (
 
 # ── Structured data JSON-LD ──
 def build_structured_data(cfg, page=None):
-    base = cfg["base_url"]
+    base = cfg.get("canonical_url", cfg["base_url"])
     brand = cfg["brand"]
     desc = cfg["description"]
     if page is None:  # homepage
@@ -685,7 +685,15 @@ def build_structured_data(cfg, page=None):
     # Medical condition pages: add MedicalWebPage schema
     medical_slugs = {"endometriosis", "adenomyosis", "diagnosis", "treatments",
                      "medications", "comorbidities", "fertility", "find-a-specialist"}
-    if page.get("slug") in medical_slugs:
+    slug = page.get("slug")
+    if slug in medical_slugs:
+        if slug == "adenomyosis":
+            condition_name = "Adenomyosis"
+        elif slug in ("diagnosis", "treatments", "medications", "comorbidities",
+                      "fertility", "find-a-specialist"):
+            condition_name = "Endometriosis, Adenomyosis"
+        else:
+            condition_name = "Endometriosis"
         result += f'''
 <script type="application/ld+json">
 {{
@@ -697,7 +705,7 @@ def build_structured_data(cfg, page=None):
   "lastReviewed": "{lastmod}",
   "about": {{
     "@type": "MedicalCondition",
-    "name": "Endometriosis"
+    "name": "{condition_name}"
   }}
 }}
 </script>'''
@@ -734,9 +742,134 @@ def build_search_index(pages, cfg):
         })
     return json.dumps(index, ensure_ascii=False)
 
+# ── Resource directory ──
+def load_resources():
+    """Load resources.json and return (categories, sections_by_id)."""
+    path = os.path.join(ROOT, "data", "resources.json")
+    if not os.path.exists(path):
+        return [], {}
+    with open(path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    sections_by_id = {}
+    for sec in data.get("sections", []):
+        sections_by_id[sec["id"]] = sec
+    categories = data.get("toc", {}).get("categories", [])
+    return categories, sections_by_id
+
+def _slugify_category(label):
+    """Convert category label to URL slug."""
+    return re.sub(r'[^a-z0-9]+', '-', label.lower()).strip('-')
+
+def _extract_domain(url):
+    """Extract display domain from a URL."""
+    try:
+        from urllib.parse import urlparse
+        host = urlparse(url).netloc
+        if host.startswith("www."):
+            host = host[4:]
+        return host
+    except Exception:
+        return ""
+
+def build_resource_index_html(categories, content_base):
+    """Build /resources/ index page with category cards."""
+    cards = []
+    for cat in categories:
+        slug = _slugify_category(cat["label"])
+        count = len(cat.get("section_ids", []))
+        cards.append(
+            f'<a href="{content_base}resources/{slug}/" class="card home-journey-card">'
+            f'<h3 class="card-title">{html_mod.escape(cat["label"])}</h3>'
+            f'<p class="card-desc">{count} sections</p></a>'
+        )
+    return (
+        '<h1>Resources</h1>\n'
+        '<p>Curated resources for Endometriosis and adenomyosis - organized by topic.</p>\n'
+        '<div class="home-journey-grid" style="margin-top:var(--space-lg)">\n'
+        + "\n".join(cards)
+        + '\n</div>'
+    )
+
+def build_resource_category_html(cat, sections_by_id, content_base):
+    """Build a single category page with all entries grouped by section."""
+    parts = [f'<h1>{html_mod.escape(cat["label"])}</h1>']
+    for sec_id in cat.get("section_ids", []):
+        sec = sections_by_id.get(sec_id)
+        if not sec:
+            continue
+        parts.append(f'<h2 id="{html_mod.escape(sec_id)}">{html_mod.escape(sec["title"])}</h2>')
+        if sec.get("type") == "raw":
+            # Raw sections just show a note
+            parts.append('<p><em>See the full README for detailed information on this topic.</em></p>')
+            continue
+        entries = sec.get("entries", [])
+        if not entries:
+            continue
+        parts.append('<div class="resource-entries">')
+        for entry in entries:
+            title = html_mod.escape(entry.get("title", ""))
+            url = entry.get("url", "")
+            desc = html_mod.escape(entry.get("description", ""))
+            domain = _extract_domain(url)
+            status = entry.get("status", "")
+            status_badge = ""
+            if status and status != "ok":
+                status_badge = f' <span class="resource-status resource-status-{html_mod.escape(status)}">{html_mod.escape(status)}</span>'
+            parts.append(
+                f'<div class="resource-entry">'
+                f'<a href="{html_mod.escape(url)}" target="_blank" rel="noopener noreferrer" class="resource-entry-title">{title}</a>'
+                f'{status_badge}'
+                f'<span class="resource-entry-domain">{html_mod.escape(domain)}</span>'
+            )
+            if desc:
+                parts.append(f'<p class="resource-entry-desc">{desc}</p>')
+            parts.append('</div>')
+        parts.append('</div>')
+    parts.append(f'<p style="margin-top:var(--space-lg)"><a href="{content_base}resources/">&larr; All resource categories</a></p>')
+    return "\n".join(parts)
+
+def build_resource_pages(base_tpl, page_tpl, cfg, categories, sections_by_id, dist_dir, lang="en", content_base=None, get_hreflang=None):
+    """Build /resources/ index and per-category pages."""
+    if not categories:
+        return 0
+    base_url = cfg["base_url"]
+    if content_base is None:
+        content_base = base_url
+
+    count = 0
+
+    # Index page
+    index_html = build_resource_index_html(categories, content_base)
+    inner = page_tpl.replace("{{TOC}}", "").replace("{{PAGE_CONTENT}}", index_html).replace("{{LASTMOD}}", "")
+    inner = inner.replace("{{CONTENT_BASE}}", content_base).replace("{{BASE_URL}}", base_url)
+    meta = {"title": "Resources", "description": "Curated resources for Endometriosis and adenomyosis.", "permalink": f"{content_base}resources/", "slug": "resources"}
+    hreflang = get_hreflang("resources") if get_hreflang else ""
+    page_html = render_page(base_tpl, cfg, inner, meta, lang=lang, content_base=content_base, hreflang=hreflang)
+    res_dir = os.path.join(dist_dir, "resources")
+    os.makedirs(res_dir, exist_ok=True)
+    with open(os.path.join(res_dir, "index.html"), "w", encoding="utf-8") as f:
+        f.write(page_html)
+    count += 1
+
+    # Category pages
+    for cat in categories:
+        cat_slug = _slugify_category(cat["label"])
+        cat_html = build_resource_category_html(cat, sections_by_id, content_base)
+        inner = page_tpl.replace("{{TOC}}", "").replace("{{PAGE_CONTENT}}", cat_html).replace("{{LASTMOD}}", "")
+        inner = inner.replace("{{CONTENT_BASE}}", content_base).replace("{{BASE_URL}}", base_url)
+        meta = {"title": cat["label"], "description": f"Resources for {cat['label']}.", "permalink": f"{content_base}resources/{cat_slug}/", "slug": f"resources/{cat_slug}"}
+        page_html = render_page(base_tpl, cfg, inner, meta, lang=lang, content_base=content_base, hreflang="")
+        cat_dir = os.path.join(res_dir, cat_slug)
+        os.makedirs(cat_dir, exist_ok=True)
+        with open(os.path.join(cat_dir, "index.html"), "w", encoding="utf-8") as f:
+            f.write(page_html)
+        count += 1
+
+    return count
+
 # ── Sitemap ──
-def build_sitemap(pages, cfg, lang_pages_map=None):
-    base = cfg["base_url"]
+def build_sitemap(pages, cfg, lang_pages_map=None, available_langs=None):
+    base = cfg.get("canonical_url", cfg["base_url"])
     urls = []
     # Homepage
     urls.append(f'  <url>\n    <loc>{base}</loc>\n    <priority>1.0</priority>\n  </url>')
@@ -749,13 +882,20 @@ def build_sitemap(pages, cfg, lang_pages_map=None):
             f'    <lastmod>{lastmod}</lastmod>\n'
             f'    <priority>0.8</priority>\n  </url>'
         )
-    # Language pages
+    # Language pages - only include pages with actual translations (not English fallbacks)
     if lang_pages_map:
+        translated_slugs = available_langs or {}
         for lang in sorted(lang_pages_map):
+            lang_translated = translated_slugs.get(lang, set())
             lang_base = f'{base}{lang}/'
-            urls.append(f'  <url>\n    <loc>{lang_base}</loc>\n    <priority>0.9</priority>\n  </url>')
+            # Only include lang homepage if there's at least one translated page
+            if lang_translated:
+                urls.append(f'  <url>\n    <loc>{lang_base}</loc>\n    <priority>0.9</priority>\n  </url>')
             for slug, page in sorted(lang_pages_map[lang].items()):
                 if slug == "_index" or page.get("draft"):
+                    continue
+                # Skip pages without real translation files
+                if slug not in lang_translated:
                     continue
                 lastmod = page.get("lastmod", page.get("date", DEFAULT_DATE))
                 urls.append(
@@ -848,13 +988,13 @@ def render_page(base_tpl, cfg, inner_html, page_meta=None, lang="en", content_ba
         content_base = base_url
 
     if page_meta:
-        title = f'{brand} - {page_meta.get("title", "")}'
+        title = f'{page_meta.get("title", "")} - {brand}'
         desc = page_meta.get("description", cfg["description"])
         page_url = page_meta.get("permalink", base_url)
         structured = build_structured_data(cfg, page_meta)
         og_type = "article"
     else:
-        title = brand
+        title = f'{brand} - Endometriosis & Adenomyosis Resources'
         desc = cfg["description"]
         page_url = content_base
         structured = build_structured_data(cfg)
@@ -932,14 +1072,28 @@ def build_pages_for_lang(base_tpl, page_tpl, home_tpl, four04_tpl, cfg, pages,
         if page.get("draft"):
             continue
 
+        is_untranslated = lang != "en" and page.get("_untranslated")
+
         custom_tpl_name = page.get("template")
         if custom_tpl_name:
             inner = read_tpl(f"{custom_tpl_name}.html")
         else:
             inner = page_tpl
+            # Mark article with lang="en" for untranslated content
+            if is_untranslated:
+                inner = inner.replace('<article class="post">', '<article class="post" lang="en">')
             toc = build_toc(page["html"]) if page.get("toc", True) else ""
             inner = inner.replace("{{TOC}}", toc)
-            inner = inner.replace("{{PAGE_CONTENT}}", page["html"])
+            # Add untranslated notice before content
+            notice = ""
+            if is_untranslated:
+                notice = '<div class="untranslated-notice" data-i18n="untranslated_notice">This page is not yet translated and is shown in English.</div>\n    '
+            inner = inner.replace("{{PAGE_CONTENT}}", notice + page["html"])
+            lastmod = page.get("lastmod", page.get("date", ""))
+            if lastmod:
+                inner = inner.replace("{{LASTMOD}}", f'<p class="page-lastmod">Last reviewed: <time datetime="{lastmod}">{lastmod}</time></p>')
+            else:
+                inner = inner.replace("{{LASTMOD}}", "")
 
         inner = inner.replace("{{CONTENT_BASE}}", content_base)
         inner = inner.replace("{{BASE_URL}}", base_url)
@@ -957,7 +1111,12 @@ def build_pages_for_lang(base_tpl, page_tpl, home_tpl, four04_tpl, cfg, pages,
     with open(os.path.join(dist_dir, "404.html"), "w", encoding="utf-8") as f:
         f.write(four04_html)
 
-    count = len([s for s in pages if s != '_index' and not pages[s].get('draft')])
+    # Resource directory (English only for now)
+    res_categories, res_sections = load_resources()
+    res_count = build_resource_pages(base_tpl, page_tpl, cfg, res_categories, res_sections,
+                                      dist_dir, lang=lang, content_base=content_base, get_hreflang=get_hreflang)
+
+    count = len([s for s in pages if s != '_index' and not pages[s].get('draft')]) + res_count
     label = lang if lang != "en" else "English"
     print(f"  {label}: {count} pages")
 
@@ -1121,7 +1280,7 @@ def main():
 
     # Build sitemap (includes all languages)
     with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
-        f.write(build_sitemap(pages, cfg, lang_pages_map if lang_pages_map else None))
+        f.write(build_sitemap(pages, cfg, lang_pages_map if lang_pages_map else None, available_langs))
 
     # Write .nojekyll
     with open(os.path.join(DIST, ".nojekyll"), "w") as f:

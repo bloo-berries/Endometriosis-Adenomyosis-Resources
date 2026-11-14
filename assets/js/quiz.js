@@ -76,7 +76,9 @@
             } else if (count < 3) {
                 results.innerHTML = '<div class="quiz-results-inner quiz-results-mild">' +
                     '<p class="quiz-results-heading">' + t('quiz_result_mild_heading', 'Worth mentioning to your doctor') + '</p>' +
-                    '<p>' + t('quiz_result_mild_body', 'If these symptoms affect your quality of life, it\u2019s worth discussing them at your next appointment.') + '</p></div>';
+                    '<p>' + t('quiz_result_mild_body', 'If these symptoms affect your quality of life, it\u2019s worth discussing them at your next appointment.') + '</p>' +
+                    '<a href="' + (window.__contentBase || '/') + 'tracker/" class="quiz-step-link"><span class="quiz-step-text">' + t('quiz_step_tracker', 'Track your symptoms') + '</span></a>' +
+                    '</div>';
                 results.classList.add('has-content');
                 resetBtn.style.display = '';
             } else {
@@ -84,9 +86,9 @@
                     '<p class="quiz-results-heading">' + t('quiz_result_match_heading', 'This pattern is consistent with Endo or Adeno') + '</p>' +
                     '<p>' + t('quiz_result_match_body', 'Selecting ' + count + ' symptoms suggests a pattern worth investigating. Here are your recommended next steps:') + '</p>' +
                     '<div class="quiz-next-steps">' +
-                    '<a href="diagnosis/" class="quiz-step-link"><span class="quiz-step-num">1</span><span class="quiz-step-text">' + t('quiz_step_diagnosis', 'Learn about diagnosis') + '</span></a>' +
-                    '<a href="find-a-specialist/" class="quiz-step-link"><span class="quiz-step-num">2</span><span class="quiz-step-text">' + t('quiz_step_specialist', 'Find a specialist') + '</span></a>' +
-                    '<a href="tracker/" class="quiz-step-link"><span class="quiz-step-num">3</span><span class="quiz-step-text">' + t('quiz_step_tracker', 'Track your symptoms') + '</span></a>' +
+                    '<a href="' + (window.__contentBase || '/') + 'diagnosis/" class="quiz-step-link"><span class="quiz-step-num">1</span><span class="quiz-step-text">' + t('quiz_step_diagnosis', 'Learn about diagnosis') + '</span></a>' +
+                    '<a href="' + (window.__contentBase || '/') + 'find-a-specialist/" class="quiz-step-link"><span class="quiz-step-num">2</span><span class="quiz-step-text">' + t('quiz_step_specialist', 'Find a specialist') + '</span></a>' +
+                    '<a href="' + (window.__contentBase || '/') + 'tracker/" class="quiz-step-link"><span class="quiz-step-num">3</span><span class="quiz-step-text">' + t('quiz_step_tracker', 'Track your symptoms') + '</span></a>' +
                     '</div></div>';
                 results.classList.add('has-content');
                 resetBtn.style.display = '';

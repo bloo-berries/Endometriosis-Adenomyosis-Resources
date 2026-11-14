@@ -9,7 +9,9 @@ tags: ["Endometriosis", "memorial", "advocacy", "awareness"]
 keywords: ["Endometriosis deaths", "lost to Endometriosis", "Endometriosis memorial", "Njambi Koikai", "Hilary Mantel", "Jenneh Rishe", "Nicola Thyne"]
 ---
 
-## In Memory
+# In Memory
+
+**Content note:** This page contains accounts of death, suicide, and medical neglect. If you are struggling, please reach out to a crisis line - <a href="tel:988">988</a> (USA), <a href="tel:116123">116 123</a> (UK), or visit [findahelpline.com](https://findahelpline.com) for your country.
 
 Endometriosis is not "just a bad period." It is a systemic disease that can affect every organ, erode quality of life, and - in severe cases - contribute to premature death. This page honors those who lived with Endometriosis, spoke openly about it, and whose voices continue to drive change even after their passing.
 
@@ -85,18 +87,6 @@ Endometriosis is not "just a bad period." It is a systemic disease that can affe
     <span class="person-years">2003–2021</span>
     <span class="person-role" data-i18n="person_trinity_graves_role">Student & Advocate, Chicago</span>
     <span class="person-condition" data-i18n="person_trinity_graves_condition">Endo + adeno, dismissed by 15 doctors</span>
-  </div>
-  <div class="person-card" role="button" tabindex="0" data-memorial="true"
-       data-bio="Swedish woman dismissed by 32 doctors before her Endometriosis was taken seriously."
-       data-detail="Sought help from 32 different doctors in Sweden who dismissed her symptoms before receiving appropriate care. Her story was featured in Aftonbladet, highlighting systemic failures in diagnosing Endometriosis."
-       data-i18n-bio="person_emilia_levnadsglad_bio"
-       data-i18n-detail="person_emilia_levnadsglad_detail"
-       data-link="https://www.aftonbladet.se/halsa/a/VRG4o3/nonchalerad--av-32-lakare">
-    <div class="person-avatar"><img src="{{BASE_URL}}images/people/Emilia-Levnadsglad.webp" alt="Emilia Levnadsglad" loading="lazy"></div>
-    <strong class="person-name">Emilia Levnadsglad</strong>
-    <span class="person-years"></span>
-    <span class="person-role" data-i18n="person_emilia_levnadsglad_role">Advocate, Sweden</span>
-    <span class="person-condition" data-i18n="person_emilia_levnadsglad_condition">Dismissed by 32 doctors</span>
   </div>
   <div class="person-card" role="button" tabindex="0" data-memorial="true"
        data-bio="Young woman who lost her life to Endometriosis."

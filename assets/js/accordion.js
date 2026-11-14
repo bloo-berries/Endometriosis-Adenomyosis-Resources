@@ -13,7 +13,7 @@
         return text.substring(0, max).replace(/\s+\S*$/, '') + '\u2026';
     }
 
-    var tables = document.querySelectorAll('.content table');
+    var tables = document.querySelectorAll('.content table[data-accordion="table"]');
     tables.forEach(function(table) {
         var thead = table.querySelector('thead');
         if (!thead) return;

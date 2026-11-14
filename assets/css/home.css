@@ -56,6 +56,14 @@
   color: var(--text-muted);
 }
 
+.home-hero-asterisk {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.6em;
+  vertical-align: super;
+  line-height: 0;
+}
+
 @media (min-width: 48rem) {
   .home-hero-sub {
     font-size: var(--text-lg);
@@ -386,10 +394,46 @@ a.home-section-link:focus-visible {
 
 .home-people-all:hover { text-decoration: underline; }
 
-.home-people-strip {
+.home-people-scroll {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.home-people-prev,
+.home-people-next {
+  display: none;
+  flex: 0 0 auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--text-muted);
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.home-people-prev:hover,
+.home-people-next:hover {
+  color: var(--text);
+  border-color: var(--text-muted);
+}
+
+@media (min-width: 48rem) {
+  .home-people-prev,
+  .home-people-next {
+    display: inline-flex;
+  }
+}
+
+.home-people-track {
   display: flex;
   gap: var(--space-sm);
   overflow-x: auto;
+  flex: 1;
   padding: var(--space-xs) 0 var(--space-sm);
   scrollbar-width: none;
   -webkit-mask-image: linear-gradient(to right, transparent, black 1.5rem, black calc(100% - 1.5rem), transparent);
@@ -397,12 +441,12 @@ a.home-section-link:focus-visible {
 }
 
 @media (min-width: 48rem) {
-  .home-people-strip {
+  .home-people-track {
     gap: var(--space-md);
   }
 }
 
-.home-people-strip::-webkit-scrollbar { display: none; }
+.home-people-track::-webkit-scrollbar { display: none; }
 
 .home-people-card {
   flex: 0 0 auto;
@@ -742,6 +786,173 @@ a.home-section-link:focus-visible {
     justify-content: center;
     gap: var(--space-lg);
   }
+}
+
+/* =====================================================================
+ * Home: Journey cards (3 pathways)
+ * ===================================================================== */
+
+.home-journeys {
+  margin-top: var(--space-lg);
+}
+
+.home-journey-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+@media (min-width: 48rem) {
+  .home-journey-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.home-journey-card {
+  text-align: center;
+  padding: var(--space-lg) var(--space-md);
+}
+
+.home-journey-card .card-title {
+  font-size: var(--text-lg);
+  color: var(--accent);
+}
+
+/* =====================================================================
+ * Home: Tools (4-card grid)
+ * ===================================================================== */
+
+.home-tools {
+  margin-top: var(--space-xl);
+  max-width: 48rem;
+  margin-inline: auto;
+}
+
+.home-tools-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-sm);
+}
+
+@media (min-width: 48rem) {
+  .home-tools-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.home-tool-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: var(--space-md);
+}
+
+.home-tool-card .card-icon {
+  margin-top: 0.125rem;
+}
+
+/* =====================================================================
+ * Home: Key facts (full-sentence stats)
+ * ===================================================================== */
+
+.home-stats-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xs);
+}
+
+@media (min-width: 48rem) {
+  .home-stats-row {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.home-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.125rem;
+  padding: var(--space-xs) var(--space-sm);
+  min-block-size: var(--tap-min);
+  text-decoration: none;
+  text-align: center;
+  color: inherit;
+}
+
+.home-stat:hover,
+.home-stat:focus-visible {
+  text-decoration: none;
+}
+
+.home-stat:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.home-stat .stat-number {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--heading);
+  line-height: 1;
+}
+
+.home-stat .stat-label {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  margin-top: 0;
+}
+
+
+/* =====================================================================
+ * Home: Video card title
+ * ===================================================================== */
+
+.video-card-title {
+  display: block;
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* =====================================================================
+ * Home: In Memory text link
+ * ===================================================================== */
+
+.home-memorial-link {
+  margin-top: var(--space-md);
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.home-memorial-link a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* =====================================================================
+ * Home: About strip
+ * ===================================================================== */
+
+.home-about-strip {
+  margin-top: var(--space-xl);
+  padding: var(--space-lg) var(--space-md);
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.home-about-strip p {
+  max-inline-size: 40rem;
+  margin-inline: auto;
+}
+
+.home-about-strip a {
+  color: var(--accent);
+  font-weight: 600;
 }
 
 .home-closing-link {

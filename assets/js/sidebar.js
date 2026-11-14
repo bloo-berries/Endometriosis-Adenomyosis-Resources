@@ -27,8 +27,8 @@
         toggle.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
     }
 
-    // Apply persisted state on load; collapse groups 1 & 2 by default
-    var DEFAULT_COLLAPSED = ['nav-group-1'];
+    // Apply persisted state on load; all groups open by default
+    var DEFAULT_COLLAPSED = [];
     var hasStored = false;
     try { hasStored = localStorage.getItem(STORAGE_KEY) !== null; } catch (e) {}
     var collapsed = hasStored ? loadCollapsed() : DEFAULT_COLLAPSED;

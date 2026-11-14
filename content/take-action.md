@@ -62,16 +62,16 @@ For a partner or family member:
 If you're in crisis (suicidal thoughts, unmanageable pain, considering self-harm), please reach out to a crisis line in your country. Endo's mental-health toll is real. You deserve support today.
 
 <div class="crisis-grid">
-<div class="crisis-card"><div class="crisis-region">International</div><div class="crisis-name">Crisis Text Line</div><div class="crisis-number">Text HOME to 741741</div></div>
-<div class="crisis-card"><div class="crisis-region">USA</div><div class="crisis-name">988 Suicide & Crisis Lifeline</div><div class="crisis-number">988</div></div>
-<div class="crisis-card"><div class="crisis-region">USA</div><div class="crisis-name">SAMHSA Helpline</div><div class="crisis-number">1-800-662-4357</div></div>
-<div class="crisis-card"><div class="crisis-region">UK</div><div class="crisis-name">Samaritans</div><div class="crisis-number">116 123</div></div>
-<div class="crisis-card"><div class="crisis-region">Australia</div><div class="crisis-name">Lifeline</div><div class="crisis-number">13 11 14</div></div>
-<div class="crisis-card"><div class="crisis-region">Australia</div><div class="crisis-name">Beyond Blue</div><div class="crisis-number">1300 22 4636</div></div>
-<div class="crisis-card"><div class="crisis-region">Canada</div><div class="crisis-name">Crisis Services Canada</div><div class="crisis-number">1-833-456-4566</div></div>
-<div class="crisis-card"><div class="crisis-region">New Zealand</div><div class="crisis-name">Need to Talk?</div><div class="crisis-number">1737</div></div>
-<div class="crisis-card"><div class="crisis-region">Ireland</div><div class="crisis-name">Samaritans Ireland</div><div class="crisis-number">116 123</div></div>
-<div class="crisis-card"><div class="crisis-region">India</div><div class="crisis-name">iCall</div><div class="crisis-number">9152987821</div></div>
+<div class="crisis-card"><div class="crisis-region">International</div><div class="crisis-name">Crisis Text Line</div><div class="crisis-number"><a href="sms:741741&body=HOME">Text HOME to 741741</a></div></div>
+<div class="crisis-card"><div class="crisis-region">USA</div><div class="crisis-name">988 Suicide & Crisis Lifeline</div><div class="crisis-number"><a href="tel:988">988</a></div></div>
+<div class="crisis-card"><div class="crisis-region">USA</div><div class="crisis-name">SAMHSA Helpline</div><div class="crisis-number"><a href="tel:+18006624357">1-800-662-4357</a></div></div>
+<div class="crisis-card"><div class="crisis-region">UK</div><div class="crisis-name">Samaritans</div><div class="crisis-number"><a href="tel:116123">116 123</a></div></div>
+<div class="crisis-card"><div class="crisis-region">Australia</div><div class="crisis-name">Lifeline</div><div class="crisis-number"><a href="tel:131114">13 11 14</a></div></div>
+<div class="crisis-card"><div class="crisis-region">Australia</div><div class="crisis-name">Beyond Blue</div><div class="crisis-number"><a href="tel:1300224636">1300 22 4636</a></div></div>
+<div class="crisis-card"><div class="crisis-region">Canada</div><div class="crisis-name">988 Suicide Crisis Helpline</div><div class="crisis-number"><a href="tel:988">9-8-8</a></div></div>
+<div class="crisis-card"><div class="crisis-region">New Zealand</div><div class="crisis-name">Need to Talk?</div><div class="crisis-number"><a href="tel:1737">1737</a></div></div>
+<div class="crisis-card"><div class="crisis-region">Ireland</div><div class="crisis-name">Samaritans Ireland</div><div class="crisis-number"><a href="tel:116123">116 123</a></div></div>
+<div class="crisis-card"><div class="crisis-region">India</div><div class="crisis-name">iCall</div><div class="crisis-number"><a href="tel:+919152987821">9152987821</a></div></div>
 </div>
 
 [findahelpline.com](https://findahelpline.com) lists hotlines for 130+ countries.

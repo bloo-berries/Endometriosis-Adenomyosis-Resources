@@ -16,18 +16,41 @@ This site is built to handle your data with care. Symptom information is sensiti
 
 ## What stays on your device
 
-Everything below lives only in your browser's `localStorage`. It is **never transmitted** to any server, never read by us, and never shared with third parties.
+Everything below lives only in your browser. It is **never transmitted** to any server, never read by us, and never shared with third parties.
 
 | What | Where |
 |---|---|
-| Symptom quiz answers (current session) | In-memory only; cleared when you navigate away |
-| Saved quiz results (if you opt in) | `localStorage` key `quiz-result` |
-| Symptom tracker entries | `localStorage` key `tracker-entries` |
+| Symptom quiz answers (current session) | In-memory only; cleared when you navigate away. Nothing is saved. |
+| Symptom tracker entries | IndexedDB database `endo-tracker` (on your device only) |
 | Theme preference (light/dark) | `localStorage` key `theme` |
 | Language preference | `localStorage` key `site-language` |
 | Sidebar expand/collapse state | `localStorage` key `sidebar-groups` |
 
-You can clear all of this at any time using your browser's "Clear site data" option, or via the **Clear my data** button below.
+You can clear all of this at any time using your browser's "Clear site data" option, or use the button below.
+
+<div id="clear-data-section">
+<button type="button" id="clear-my-data" class="home-hero-cta-secondary" style="cursor:pointer; display:inline-block; margin-top:0.5rem;">Clear my data</button>
+<p id="clear-data-msg" aria-live="polite" style="margin-top:0.5rem;"></p>
+</div>
+
+<script>
+document.getElementById('clear-my-data').addEventListener('click', function() {
+    var msg = document.getElementById('clear-data-msg');
+    try {
+        localStorage.clear();
+        var dbs = ['endo-tracker'];
+        var deleted = 0;
+        dbs.forEach(function(name) {
+            var req = indexedDB.deleteDatabase(name);
+            req.onsuccess = function() { deleted++; if (deleted === dbs.length) msg.textContent = 'All site data cleared.'; };
+            req.onerror = function() { deleted++; if (deleted === dbs.length) msg.textContent = 'localStorage cleared. Some databases could not be deleted.'; };
+        });
+        if (typeof indexedDB === 'undefined') msg.textContent = 'localStorage cleared.';
+    } catch(e) {
+        msg.textContent = 'Error: ' + e.message;
+    }
+});
+</script>
 
 ## What we send to third parties
 

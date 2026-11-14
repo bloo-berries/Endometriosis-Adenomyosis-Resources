@@ -2,7 +2,7 @@
 title: "Endometriosis Resources"
 description: "Comprehensive Endometriosis guide covering symptoms, stages, diagnosis methods, treatment options, and support resources. Approximately 10% of women of reproductive age have Endometriosis, around 190 million worldwide (WHO)."
 date: 2025-01-27
-lastmod: 2026-02-27
+lastmod: 2026-11-14
 draft: false
 toc: false
 tags: ["Endometriosis", "diagnosis", "treatment", "symptoms"]
@@ -13,7 +13,7 @@ keywords: ["Endometriosis symptoms", "Endometriosis stages", "Endometriosis trea
 
 [Endometriosis](https://en.wikipedia.org/wiki/Endometriosis) is a chronic condition where tissue similar to the uterine lining grows outside the uterus, causing pain, heavy periods, and infertility.
 
-### Endometriosis Symptoms by Stage
+## Symptoms by Stage
 
 |Stage/Type|Severity|Key Symptoms|
 |---|---|---|
@@ -47,7 +47,7 @@ Diagnosis typically involves clinical evaluation, imaging, and sometimes laparos
 
 ## Treatment Overview
 
-There is no cure for Endometriosis, but symptoms can be managed through surgery, medication, and supportive therapies. **Laparoscopic excision surgery** is the gold standard. See [Diagnosis](/diagnosis/) for surgical details and [Medications](/medications/) for a full drug comparison.
+There is no cure for Endometriosis, but symptoms can be managed through surgery, medication, and supportive therapies. **Laparoscopic excision surgery** is the gold standard for surgical treatment, as it removes lesions including their roots and has lower recurrence rates than ablation. See [Treatments](/treatments/) for all options and [Medications](/medications/) for a full drug comparison.
 
 ## Research and Studies
 

@@ -17,10 +17,16 @@
   box-sizing: border-box;
 }
 
+/* Ensure the HTML hidden attribute always wins over display overrides */
+[hidden] {
+  display: none;
+}
+
 /* ===== Root ===== */
 
 html {
-  font-size: 16px;
+  font-size: 100%;
+  color-scheme: light dark;
   line-height: 1.55;
   -webkit-text-size-adjust: 100%;
   -moz-text-size-adjust: 100%;
@@ -146,7 +152,9 @@ a[target="_blank"]::after {
 .home-help-cta-btn[target="_blank"]::after,
 .home-people-card[target="_blank"]::after,
 .carousel-credit a[target="_blank"]::after,
-.footer-link[target="_blank"]::after {
+.footer-link[target="_blank"]::after,
+.site-footer-links a[target="_blank"]::after,
+.site-footer-donate[target="_blank"]::after {
   display: none;
 }
 

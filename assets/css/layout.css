@@ -19,12 +19,6 @@
   min-height: 100vh; /* fallback */
 }
 
-@media (min-width: 64rem) {
-  .shell {
-    grid-template-columns: 1fr;
-  }
-}
-
 /* ====================================================================
  * Topbar
  * ==================================================================== */
@@ -50,21 +44,23 @@
   }
 }
 
-.topbar-home {
+.topbar-brand {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
   min-block-size: var(--tap-min);
-  min-inline-size: var(--tap-min);
-  color: var(--text);
-  border-radius: var(--radius-sm);
+  color: var(--heading);
+  font-weight: 800;
+  font-size: var(--text-lg);
+  letter-spacing: -0.02em;
   text-decoration: none;
+  border-radius: var(--radius-sm);
+  padding: 0 var(--space-xs);
+  white-space: nowrap;
 }
 
-.topbar-home:hover,
-.topbar-home:focus-visible {
-  background-color: var(--surface-raised);
-  color: var(--text);
+.topbar-brand:hover,
+.topbar-brand:focus-visible {
+  color: var(--accent);
   text-decoration: none;
 }
 
@@ -88,7 +84,8 @@
   transform: translateX(-50%);
   display: flex;
   align-items: center;
-  width: min(45%, 14rem);
+  width: min(40%, 12rem);
+  min-width: 0;
 }
 
 @media (min-width: 48rem) {
@@ -223,9 +220,9 @@
   text-align: center;
 }
 
-/* Urgent help link in topbar - visible on mobile only */
+/* Urgent help link in topbar - visible at all breakpoints */
 .topbar-urgent {
-  display: none;
+  display: inline-flex;
   align-items: center;
   gap: 0.25rem;
   padding: 0.25rem var(--space-sm);
@@ -248,7 +245,7 @@
   color: var(--surface);
 }
 
-/* Hide topbar actions (lang/theme) on mobile - they live in sidebar instead */
+/* Topbar actions: lang, theme, help */
 .topbar-actions {
   display: flex;
   align-items: center;
@@ -257,82 +254,29 @@
   justify-self: end;
 }
 
-@media (min-width: 48rem) {
-  .topbar-urgent {
-    display: inline-flex;
-  }
-}
+/* .topbar-urgent is now visible at all breakpoints */
 
-/* Settings gear button + dropdown panel */
-.topbar-settings-wrap {
-  position: relative;
-}
-
-.topbar-settings-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-block-size: var(--tap-min);
-  min-inline-size: var(--tap-min);
-  color: var(--text);
-  border-radius: var(--radius-sm);
-  transition: background-color var(--transition-fast);
-}
-
-.topbar-settings-btn:hover,
-.topbar-settings-btn:focus-visible {
-  background-color: var(--surface-raised);
-}
-
-.topbar-settings-panel {
-  position: absolute;
-  top: calc(100% + var(--space-xs));
-  inset-inline-end: 0;
-  z-index: 35;
-  padding: var(--space-xs);
-  background: var(--surface);
-  border: none;
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-md);
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: var(--space-xs);
-}
-
-.topbar-settings-panel[hidden] {
+/* Lang picker in topbar - hidden on mobile (lives in sidebar instead) */
+.topbar-lang-select {
   display: none;
-}
-
-.settings-row {
-  display: inline-flex;
-  align-items: center;
-}
-
-.settings-label {
-  font-size: var(--text-sm);
-  font-weight: 600;
-  color: var(--text-muted);
-}
-
-.settings-select {
   padding: var(--space-xs) var(--space-sm);
   background: transparent;
   color: var(--text);
-  border: none;
+  border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   font-size: var(--text-xs);
   font-weight: 600;
   cursor: pointer;
   max-width: 7rem;
+  min-block-size: var(--tap-min);
 }
 
-.settings-select:hover,
-.settings-select:focus-visible {
-  border-color: var(--accent);
+@media (min-width: 48rem) {
+  .topbar-lang-select { display: block; }
 }
 
-.settings-theme-btn {
+/* Theme toggle button in topbar */
+.topbar-theme-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -347,14 +291,9 @@
   transition: background var(--transition-fast);
 }
 
-.settings-theme-btn:hover,
-.settings-theme-btn:focus-visible {
+.topbar-theme-btn:hover,
+.topbar-theme-btn:focus-visible {
   background: var(--hover-subtle);
-}
-
-.settings-theme-label {
-  font-size: var(--text-xs);
-  color: var(--text-muted);
 }
 
 @media (min-width: 48rem) {
@@ -383,13 +322,14 @@
   inset-block-start: 3.5rem;
   inset-block-end: 0;
   inset-inline-start: 0;
-  inset-inline-end: 20%;
+  inset-inline-end: auto;
+  max-inline-size: 16rem;
   z-index: 25;
   overflow-y: auto;
   display: flex;
   flex-direction: column;
   padding: var(--space-md);
-  padding-bottom: calc(var(--space-md) + env(safe-area-inset-bottom));
+  padding-bottom: calc(4rem + env(safe-area-inset-bottom) + var(--space-md));
   background: var(--gradient-warm);
   color: var(--text-on-warm);
   /* Use logical translate via percentage on inline axis; flipped in RTL via writing direction */
@@ -495,13 +435,6 @@
   pointer-events: auto;
 }
 
-@media (min-width: 64rem) {
-  .sidebar {
-    inset-inline-end: 40%;
-    max-inline-size: 20rem;
-  }
-}
-
 .sidebar-help-link {
   display: flex;
   align-items: center;
@@ -553,6 +486,19 @@
   padding: var(--space-sm) 0;
   border-bottom: 1px solid var(--border);
   margin-bottom: var(--space-sm);
+}
+
+.sidebar-prefs select,
+.sidebar-lang {
+  padding: var(--space-xs) var(--space-sm);
+  background: transparent;
+  color: var(--text-on-warm);
+  border: 1px solid var(--nav-border);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  cursor: pointer;
+  min-block-size: var(--tap-min);
 }
 
 @media (min-width: 48rem) {
@@ -737,9 +683,7 @@
 
 @media (min-width: 64rem) {
   .content {
-    grid-column: 1;
-    grid-row: 1;
-    padding: var(--space-lg) clamp(5rem, 12vw, 12rem);
+    padding: var(--space-lg) clamp(3rem, 8vw, 8rem);
     padding-bottom: var(--space-xl);
   }
 }
@@ -825,8 +769,8 @@
 
 @media (min-width: 48rem) {
   .site-footer {
-    flex-wrap: nowrap;
-    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
   }
 }
 
@@ -846,7 +790,7 @@
   inset-inline: 0;
   z-index: 30;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   background-color: var(--surface);
   border-top: 1px solid var(--border);
   padding-bottom: env(safe-area-inset-bottom);

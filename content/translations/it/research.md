@@ -42,7 +42,7 @@ keywords: ["ricerca endometriosi", "sperimentazioni cliniche adenomiosi", "genet
   <summary>Studi di Ricerca Attivi</summary>
 
 - [Yale Study for those with Endo/Chronic Pelvic Pain who are Trans/Gender Diverse](https://www.reddit.com/r/Endo/comments/1jc2yxl/endo_study_that_compensates_100)
-  - Contattare [Roselyn Terrazos-Moreno](roselyn.terrazos-moreno@yale.edu) per ulteriori informazioni
+  - Consulta il [post dello studio](https://www.reddit.com/r/Endo/comments/1jc2yxl/endo_study_that_compensates_100) per i requisiti di idoneita e i contatti
 
 Studi Clinici Attivi:
 
