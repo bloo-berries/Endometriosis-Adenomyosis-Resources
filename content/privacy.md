@@ -33,7 +33,7 @@ You can clear all of this at any time using your browser's "Clear site data" opt
 
 By default: **nothing**.
 
-The only third-party submission on the site is the optional "help us improve" form at the end of the symptom quiz, sent to [Formspree](https://formspree.io). That form is **opt-in only**; you must check a clearly-labelled consent box to submit. Without that checkbox, no data leaves your device.
+The only third-party submission on the site is the surgery cost reporting form on the [Surgery Costs](/surgery-costs/) page, sent to [Formspree](https://formspree.io). That form is **opt-in only**; you choose to fill it in and submit. Without that action, no data leaves your device.
 
 ## Fonts and analytics
 
@@ -49,7 +49,7 @@ We do not sell, rent, or share your data with anyone. Because we do not collect 
 
 You have the right to know what data we hold about you, to have it deleted, and to opt out of any processing. Because we do not store data on our servers, this is straightforward: clear your browser's site data and the slate is wiped clean.
 
-If you submitted the optional Formspree feedback form, you can request deletion of that submission by emailing the address listed in [About](/about/).
+If you submitted the surgery cost form, you can request deletion of that submission by emailing [privacy@1in7.info](mailto:privacy@1in7.info).
 
 ## Children
 

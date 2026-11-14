@@ -24,6 +24,11 @@ This comprehensive resource list is packed with expert advice, community support
 - **[Research](/research/)**: Latest scientific findings and ongoing studies
 - **[Education & Resources](/education/)**: Organizations, community support, and financial assistance
 
+## Contact
+
+- **Corrections and feedback:** [privacy@1in7.info](mailto:privacy@1in7.info)
+- **Data deletion requests:** [privacy@1in7.info](mailto:privacy@1in7.info)
+
 ## Contributing
 
 This is a community-driven, open-source project. If you have suggestions, corrections, or additional resources to share, please contribute on [GitHub](https://github.com/bloo-berries/Endometriosis-Adenomyosis-Resources).

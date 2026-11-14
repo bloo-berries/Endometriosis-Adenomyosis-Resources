@@ -884,6 +884,8 @@ def render_page(base_tpl, cfg, inner_html, page_meta=None, lang="en", content_ba
     out = out.replace("{{OG_IMAGE}}", og_image)
     out = out.replace("{{OG_TYPE}}", og_type)
     out = out.replace("{{CSS_BUNDLE}}", cfg.get("_css_bundle", "css/bundle.css"))
+    out = out.replace("{{ITALIC_CSS}}", cfg.get("_italic_css", "css/italic.css"))
+    out = out.replace("{{AMBIENT_CSS}}", cfg.get("_ambient_css", "css/ambient.css"))
     out = out.replace("{{JS_BUNDLE}}", cfg.get("_js_bundle", "js/app.js"))
     out = out.replace("{{PAGE_CONTENT}}", inner_html)
     out = out.replace("{{LANG_OPTIONS}}", LANG_OPTIONS)
@@ -1070,18 +1072,31 @@ def main():
             with open(os.path.join(i18n_dir, f"{lang_code}.json"), "w", encoding="utf-8") as f:
                 json.dump(strings, f, ensure_ascii=False, separators=(",", ":"))
 
-    # Copy italic font CSS (loaded async, not bundled)
+    # Copy italic font CSS (loaded async, not bundled) - content-hashed
     italic_src = os.path.join(ROOT, "assets", "css", "italic.css")
     if os.path.exists(italic_src):
-        shutil.copy2(italic_src, os.path.join(css_dir, "italic.css"))
+        with open(italic_src, encoding="utf-8") as fh:
+            italic_content = fh.read()
+        italic_hash = hashlib.md5(italic_content.encode()).hexdigest()[:8]
+        italic_name = f"css/italic.{italic_hash}.css"
+        cfg["_italic_css"] = italic_name
+        with open(os.path.join(css_dir, f"italic.{italic_hash}.css"), "w", encoding="utf-8") as fh:
+            fh.write(italic_content)
+    else:
+        cfg["_italic_css"] = "css/italic.css"
 
-    # Copy ambient CSS (loaded async, decorative only - no mobile impact)
+    # Copy ambient CSS (loaded async, decorative only - no mobile impact) - content-hashed
     ambient_src = os.path.join(ROOT, "assets", "css", "ambient.css")
     if os.path.exists(ambient_src):
         with open(ambient_src, encoding="utf-8") as fh:
             ambient_content = minify_css(fh.read())
-        with open(os.path.join(css_dir, "ambient.css"), "w", encoding="utf-8") as fh:
+        ambient_hash = hashlib.md5(ambient_content.encode()).hexdigest()[:8]
+        ambient_name = f"css/ambient.{ambient_hash}.css"
+        cfg["_ambient_css"] = ambient_name
+        with open(os.path.join(css_dir, f"ambient.{ambient_hash}.css"), "w", encoding="utf-8") as fh:
             fh.write(ambient_content)
+    else:
+        cfg["_ambient_css"] = "css/ambient.css"
 
     # Load content pages
     pages = load_pages(cfg)

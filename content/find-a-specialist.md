@@ -107,7 +107,6 @@ Use these questions when evaluating a new doctor. You can also bring this list t
 
 **Genetic Data Storage**
 - [GenomesDAO](https://genomes.io/) -- Private and secure DNA data vault
-- [Nebula Genomics](https://nebula.org/) -- Secure storage and analysis of whole genome sequencing data
 
 **Trackers & Data Managers**
 - [LasaHealth](https://www.lasahealth.com/) -- Uses EHRs to identify undiagnosed chronic pelvic pain patients via AI/ML
@@ -122,7 +121,7 @@ Use these questions when evaluating a new doctor. You can also bring this list t
 
 - [Scanvio](https://www.scanvio.com/) -- Faster Endometriosis diagnosis with AI-augmented ultrasound
 - [IMAGEENDO](https://imagendo.org.au/about/) -- Reducing diagnostic delay through imaging
-- [Perplexity.ai](https://www.perplexity.ai/) -- Conversational search engine using LLMs
+- [Perplexity.ai](https://www.perplexity.ai/) -- General-purpose AI search engine; useful for researching symptoms and treatment options, but not endo-specific
 - [FEMaLe](https://findingendometriosis.eu/inovation/ai/) -- Augmented Reality application for Endometriosis
 - [Endometriosis Subtyping study](https://Github.com/Setia-Verma-Lab/endometriosis_subtyping) -- Genetic association via unsupervised clustering of clinical subtypes
 

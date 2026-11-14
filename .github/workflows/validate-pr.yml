@@ -1,0 +1,87 @@
+name: Validate PR
+
+on:
+  pull_request:
+    branches: ["main"]
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate resources.json
+        run: |
+          if [ -f data/resources.json ]; then
+            python3 generate_readme.py --validate || echo "::warning::Validation found issues (see above)"
+          fi
+
+      - name: Build site
+        run: python3 build.py --base-url=/
+
+      - name: Check internal links
+        run: |
+          python3 -c "
+          import os, re, sys
+          broken = []
+          dist = 'dist'
+          for root, dirs, files in os.walk(dist):
+              for f in files:
+                  if not f.endswith('.html'):
+                      continue
+                  path = os.path.join(root, f)
+                  with open(path) as fh:
+                      html = fh.read()
+                  for m in re.finditer(r'href=\"(/[^\"#?]*)', html):
+                      target = m.group(1).rstrip('/')
+                      full = os.path.join(dist, target.lstrip('/'))
+                      if not (os.path.isfile(full) or os.path.isfile(full + '.html') or os.path.isfile(os.path.join(full, 'index.html'))):
+                          rel = os.path.relpath(path, dist)
+                          broken.append(f'  {rel}: {m.group(1)}')
+          if broken:
+              print(f'Found {len(broken)} broken internal link(s):')
+              for b in broken:
+                  print(b)
+              sys.exit(1)
+          print('All internal links OK')
+          "
+
+      - name: Content lint
+        run: |
+          python3 -c "
+          import os, re, sys
+          issues = []
+          content_dir = 'content'
+          for f in os.listdir(content_dir):
+              if not f.endswith('.md'):
+                  continue
+              path = os.path.join(content_dir, f)
+              with open(path) as fh:
+                  lines = fh.readlines()
+              for i, line in enumerate(lines, 1):
+                  # Check for stray regex backreferences
+                  if re.search(r'\\\\1[a-z]', line):
+                      issues.append(f'{f}:{i}: stray \\\\1 replacement artifact')
+                  # Check for links to draft pages
+                  if '/resources/' in line and f != 'resources.md':
+                      issues.append(f'{f}:{i}: link to /resources/ (draft page)')
+                  # Check for em-dashes
+                  if '\u2014' in line:
+                      issues.append(f'{f}:{i}: em-dash found (use hyphens instead)')
+          if issues:
+              print(f'Content lint found {len(issues)} issue(s):')
+              for issue in issues:
+                  print(f'  {issue}')
+              sys.exit(1)
+          print('Content lint passed')
+          "

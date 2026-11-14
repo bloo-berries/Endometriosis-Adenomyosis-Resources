@@ -181,6 +181,12 @@ This resource list is packed with expert advice, community support, and the late
   - Directory helping patients find licensed Physical Therapists who specialize in pelvic and abdominal health, with filters for Endometriosis expertise
 - [Nancy's Nook Endometriosis Education](https://nancysnookendo.com/)
   - Founded by Nancy Petersen, RN; offers educational resources and a surgeon verification list. Note: not all surgeons on the list have the same skill level, experience, or treatment philosophies
+- [German Certified Endometriosis Centres](https://www.endometriose-vereinigung.de/zertifizierte-einrichtungen/)
+  - Searchable directory of 100+ certified endometriosis centres across Germany with QuEndo quality seal ratings
+- [IPPS - Find a Pelvic Pain Provider](https://www.pelvicpain.org/Find-a-Provider)
+  - International Pelvic Pain Society directory of member healthcare professionals specializing in pelvic pain
+- [Pelvic Global Provider Directory](https://directory.pelvicglobal.com/)
+  - Largest global pelvic health directory searchable by specialty including pelvic pain, sexual health, and gender-affirming care
 
 ## Diagnostic Tools and Platforms
 
@@ -225,8 +231,6 @@ This resource list is packed with expert advice, community support, and the late
 - Genetic Data Storage
   - [GenomesDAO](https://genomes.io/)
     - Genomes.io provides a private and secure DNA data vault
-  - [Nebula Genomics](https://nebula.org/)
-    - Nebula Genomics offers secure storage and analysis of whole genome sequencing data
 - Trackers & Data Managers
   - [LasaHealth](https://www.lasahealth.com/)
     - Uses electronic health records to identify undiagnosed chronic pelvic pain patients using AI/machine learning algorithms
@@ -516,6 +520,20 @@ This resource list is packed with expert advice, community support, and the late
   - Podcast by a therapist living with chronic illness, covering grief, medical trauma, pain acceptance, and mental health strategies relevant to Endometriosis patients
 - [Seleni Institute](https://www.seleni.org/)
   - Nonprofit providing mental health support and psychotherapy referrals for reproductive and maternal health challenges including Endometriosis-related infertility and chronic pain
+- [Find A Helpline](https://findahelpline.com/)
+  - Global directory of verified crisis helplines in 175+ countries; search by country and topic
+- [Telefonseelsorge (Germany)](https://www.telefonseelsorge.de/)
+  - Germany's 24/7 free anonymous crisis helpline: 0800 111 0 111 / 0800 111 0 222
+- [3114 - National Suicide Prevention (France)](https://www.3114.fr/)
+  - France's national 24/7 suicide prevention line (dial 3114), free and confidential
+- [Telefono de la Esperanza (Spain)](https://telefonodelaesperanza.org/)
+  - Spain's 24/7 emotional support and crisis line (717 003 717); also dial 024 for suicide prevention
+- [TELL Japan (Tokyo English Life Line)](https://telljp.com/)
+  - Japan's free confidential English-language crisis counselling: 03-5774-0992, daily 9am-11pm
+- [SADAG (South Africa)](https://www.sadag.org/)
+  - South Africa's largest mental health organisation; 24/7 Suicide Crisis Helpline: 0800 567 567
+- [CVV - Centro de Valorizacao da Vida (Brazil)](https://www.cvv.org.br/)
+  - Brazil's 24/7 free emotional support and suicide prevention service: dial 188
 
 ## Nutrition and Gut Health
 
@@ -537,122 +555,84 @@ This resource list is packed with expert advice, community support, and the late
 
 ## Potential Co-morbidities
 
-### Data Source
+- Research Foundation
+  - [Endometriosis Co-morbidity Study (UCSF)](https://www.sciencedirect.com/science/article/pii/S2666379125003180)
+    - Large-scale study identifying 661 significantly enriched conditions in endometriosis patients using de-identified EHRs and OMOP data model; 302 conditions replicated across independent datasets
+  - [Comorbidity Profiles of Endometriosis (NCBI)](https://www.ncbi.nlm.nih.gov/books/NBK56049)
+    - NIH comprehensive reference on endometriosis comorbidity patterns and patient subgroup clustering
+- Gynecological Conditions
+  - [Uterine Fibroids](https://en.wikipedia.org/wiki/Uterine_fibroid)
+    - Overview of uterine fibroids, which co-occur frequently with endometriosis
+  - [PCOS Awareness Association](https://www.pcosaa.org/)
+    - Patient education, specialist search tool, and annual conference for polycystic ovary syndrome
+- Autoimmune and Inflammatory
+  - [The Ehlers-Danlos Society](https://www.ehlers-danlos.com/)
+    - Global organization for hypermobile EDS and hypermobility spectrum disorders; research, education, and community support
+  - [Mast Cell Action](https://www.mastcellaction.org/)
+    - UK charity providing evidence-based mast cell activation syndrome (MCAS) information, clinical resources, and peer support
+- Neurological and Pain
+  - [American Migraine Foundation](https://americanmigrainefoundation.org/)
+    - Patient resource library covering chronic and menstrual migraine with provider directory and research registry
+  - [National Fibromyalgia Association](https://www.fmaware.org/)
+    - Patient education, support groups, and Fibromyalgia AWARE Magazine for the fibromyalgia community
+- Autonomic and Cardiovascular
+  - [Dysautonomia International](https://www.dysautonomiainternational.org/)
+    - Non-profit funding POTS research and providing patient education on all forms of dysautonomia
+- Bladder and Pelvic
+  - [Interstitial Cystitis Association](https://www.ichelp.org/)
+    - National US non-profit for interstitial cystitis and bladder pain syndrome with provider registry and support groups
+- Hormonal
+  - [International Association for Premenstrual Disorders (IAPMD)](https://www.iapmd.org/)
+    - Global non-profit with PMDD self-screening tool, provider directory, and peer support community
 
-De-identified EHRs using OMOP Common Data Model
+## Adenomyosis-Specific Resources
 
-### Research Foundation
+- Patient Guides
+  - [Adenomyosis - NHS](https://www.nhs.uk/conditions/adenomyosis/)
+    - Official NHS patient information covering symptoms, diagnosis (ultrasound and MRI), and treatment options
+  - [Adenomyosis - Mayo Clinic (Diagnosis and Treatment)](https://www.mayoclinic.org/diseases-conditions/adenomyosis/diagnosis-treatment/drc-20369143)
+    - Patient guide to imaging-based diagnosis and treatment options including hormonal therapy and surgery
+  - [Adenomyosis - Jean Hailes for Women's Health](https://www.jeanhailes.org.au/health-topics/ovaries-and-uterus/adenomyosis/)
+    - Australian patient-focused guide covering symptoms, causes, diagnosis, and treatments for adenomyosis
+  - [Adenomyosis - Healthdirect Australia](https://www.healthdirect.gov.au/adenomyosis)
+    - Australian government health portal with adenomyosis stages, symptoms, and treatment information
+- Patient Organizations
+  - [Adenomyosis Advice Association](https://www.adenomyosisadviceassociation.com/)
+    - UK-based organization offering advice, support, and information; creators of April is Adenomyosis Awareness Month
+  - [Adenomyosis Advice Association - HealthUnlocked Community](https://healthunlocked.com/adenomyosisadviceassociation)
+    - Active online community forum for adenomyosis patients, moderated by the Adenomyosis Advice Association
+  - [QENDO Australia](https://www.qendo.org.au/)
+    - Australian organization providing free support and programs for people with endometriosis, adenomyosis, and PCOS
+- Treatment Research
+  - [UAE for Adenomyosis: Systematic Review (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13373142/)
+    - Systematic review of 22 studies (1,701 patients) concluding uterine artery embolisation is safe and effective for adenomyosis
+  - [HIFU for Adenomyosis: Selection, Efficacy, Safety and Fertility](https://obgyn.onlinelibrary.wiley.com/doi/full/10.1111/aogs.13159)
+    - Review of high-intensity focused ultrasound for adenomyosis covering patient selection, outcomes, and fertility
+  - [Fertility-Sparing Adenomyosis Surgery: Systematic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12595728/)
+    - Meta-analysis of 19 studies reporting 47.4% clinical pregnancy rate and 36.5% live birth rate after fertility-sparing surgery
 
-<details>
-  <summary>Click to expand Key Findings</summary>
+## Extrapelvic Endometriosis
 
-- **661 significantly enriched conditions** identified at UCSF
-- **302 conditions replicated** across independent datasets (45% validation rate)
-- **Strong correlation strength:** Pearson r = 0.864 between datasets
-- **Patient clustering** reveals distinct subgroups requiring personalized treatment approaches
-
-</details>
-
-### Comorbidity Categories
-
-<details>
-  <summary>Click to expand Comorbidity Categories</summary>
-
-#### Gynecological Conditions (Strongest Associations)
-
-| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |
-| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |
-| [**Uterine adenomyosis**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                          | **80.6%**                   | -                         | **Very High**                             | **80.6%**             | **OR = 181 (strongest association identified)**  |
-| [**Pelvic peritoneal adhesions**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                  | **Significant**             | -                         | **Very High**                             | **Significant**       | **OR = 51.1**                                     |
-| [**Crohn's disease**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                              | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Inflammatory bowel condition with significant overlap** |
-| [**Noninflammatory disorders of female genital organs**](https://www.sciencedirect.com/science/article/pii/S2666379125003180) | **Significant**        | -                         | **Very High**                             | **Significant**       | **OR = 30.2**                                     |
-| Endometriosis                                    | -                           | 91.1%                     | High                                      | 91.1%                 | High co-occurrence with adenomyosis               |
-| [Uterine Leiomyoma (Fibroids)](https://en.wikipedia.org/wiki/Uterine_fibroid)                     | Significant                 | Significant               | Moderate                                  | Significant           | Common in both conditions                         |
-| Benign Ovarian Tumors                            | Significant                 | Significant               | Moderate                                  | Significant           | Common in both conditions                         |
-| [Polycystic Ovarian Syndrome (PCOS)](https://en.wikipedia.org/wiki/Polycystic_ovary_syndrome)               | Strong association          | -                         | Moderate                                  | Significant           | More common with Endometriosis                    |
-| Infertility                                      | Common                      | Common                    | High                                      | Common                | Can affect fertility in both conditions           |
-
-#### Gastrointestinal Disorders
-
-| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |
-| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |
-| [**Crohn's disease**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                              | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Inflammatory bowel condition with significant overlap** |
-| [Irritable Bowel Syndrome](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                         | Common                      | -                         | Moderate                                  | Common                | Differentiation via Rome IV criteria essential; gut-directed therapy improves overall quality of life |
-| [Gastroesophageal Reflux Disease (GERD)](https://www.ncbi.nlm.nih.gov/books/NBK56049/)           | Common                      | -                         | Moderate                                  | Common                | Frequently observed in Endometriosis              |
-
-#### Neurological Conditions
-
-| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |
-| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |
-| [**Migraine**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                                     | **Common**                  | -                         | **Moderate**                              | **Common**            | **Temporal persistence before/after diagnosis; shared biological pathways** |
-| [Small Fiber Neuropathy (SFN)](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                    | 30%                         | -                         | High                                      | 30%                   | Emerging link in 30% of Endometriosis cases; skin biopsy–confirmed SFN may underlie chronic pelvic pain |
-| [Sciatica](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                                         | Can occur                   | -                         | Low                                       | Rare                  | Due to nerve compression or inflammation          |
-| [Referred Shoulder Pain](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                           | Can occur                   | -                         | Low                                       | Rare                  | Possibly linked to diaphragmatic Endometriosis    |
-
-#### Mental Health Comorbidities
-
-| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |
-| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |
-| [**Depression**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                                   | **Common**                  | -                         | **High**                                  | **Common**            | **Common comorbidity requiring integrated care**  |
-| [**Anxiety disorders**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                            | **Significant**             | -                         | **High**                                  | **Significant**       | **Significant association affecting treatment outcomes** |
-| Anxiety and Depression                           | Common                      | Common                    | High                                      | Common                | Mental health impacts in both conditions          |
-
-#### Autoimmune & Inflammatory Conditions
-
-| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |
-| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |
-| [**Multiple autoimmune conditions**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)               | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Strong correlations supporting immune dysfunction theories** |
-| [Autoimmune Disorders](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                             | Increased risk              | -                         | Moderate                                  | Increased risk        | Association noted with Endometriosis              |
-| [Autoimmune Thyroiditis](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                           | -                           | 25%                       | Moderate                                  | 25%                   | 25% prevalence in adenomyosis; routine thyroid panels recommended |
-| [Thyroid Disorders](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                                | Increased risk              | -                         | Moderate                                  | Increased risk        | Higher prevalence of hypothyroidism               |
-| [Mast Cell Activation Syndrome (MCAS)](https://www.ncbi.nlm.nih.gov/books/NBK56049/)             | Up to 20%                   | -                         | 10-20%                                    | Up to 20%             | Up to 20% co-occurrence; antihistamine therapy can ameliorate pelvic pain |
-
-#### Respiratory & Allergic Conditions
-
-| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |
-| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |
-| [Asthma](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                                           | Increased risk              | -                         | Moderate                                  | Increased risk        | Possibly due to shared inflammatory pathways      |
-| [Allergies](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                                        | Increased risk              | -                         | Moderate                                  | Increased risk        | Higher incidence reported                         |
-
-#### Novel & Unexpected Associations
-
-| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |
-| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |
-| [**Eye-related diseases**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                         | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Previously underrecognized association**       |
-| [**Certain cancers**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                              | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Specific cancer types with increased risk**    |
-| [**Asthma**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                                       | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Respiratory condition with significant correlation** |
-| [**Skin disorders**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                               | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Dermatological manifestations identified**      |
-| [**Renal disorders**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                              | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Kidney-related conditions noted**              |
-
-#### Protective Associations (Novel Finding)
-
-| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |
-| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |
-| [**Hyperlipidemia**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                               | **Reduced**                 | -                         | **Protective**                            | **Significant**       | **OR = 0.67 (protective effect); statin therapy may offer benefits** |
-| [**Mixed hyperlipidemia**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                         | **Reduced**                 | -                         | **Protective**                            | **Significant**       | **OR = 0.67; potential therapeutic avenue**      |
-| [Hypercholesterolemia](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                             | Significant                 | Significant               | Moderate                                  | Varies                | Associated with both conditions                   |
-| [Hyperlipidemia](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                                   | Significant                 | Significant               | Moderate                                  | Varies                | Associated with both conditions                   |
-
-#### Other Established Comorbidities
-
-| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |
-| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |
-| [Anemia](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                                           | Less prevalent              | More prevalent            | Low in Endometriosis, High in adenomyosis | Varies                | Iron deficiency anemia more common in adenomyosis |
-| [Chronic Pelvic Pain](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                              | Common                      | Common                    | High                                      | Common                | Major symptom in both conditions                  |
-| [Postural Orthostatic Tachycardia Syndrome (POTS)](https://www.ncbi.nlm.nih.gov/books/NBK56049/) | 10-20%                      | -                         | 10-20%                                    | 10-20%                | Higher prevalence in Endometriosis                |
-| [Hypermobile Ehlers Danlos Syndrome (hEDS)](https://www.ncbi.nlm.nih.gov/books/NBK56049/)        | 10-20%                      | -                         | 10-20%                                    | 10-20%                | Higher prevalence in Endometriosis                |
-| [Interstitial Cystitis](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                            | Common                      | -                         | Moderate                                  | Common                | Often co-occurs with Endometriosis                |
-| [Fibromyalgia](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                                     | Common                      | -                         | Moderate                                  | Common                | Contributing to widespread pain                   |
-
-</details>
-
-### Clinical Implications
-
-#### Novel Therapeutic Avenues
-
-- **Statin therapy:** Based on protective lipid associations (OR = 0.67)
-- **Migraine medications:** Shared pathway treatments for neurological symptoms
-- **Multi-target approaches:** Addressing systemic inflammation across affected systems
+- General
+  - [Extrapelvic Endometriosis Guide - Endometriosis Network Canada](https://endometriosisnetwork.com/endo-hub/extrapelvic-endometriosis-a-guide-for-people-living-with-endometriosis/)
+    - Comprehensive patient guide covering diagnosis, treatment, and awareness of endometriosis outside the pelvis
+  - [Extrapelvic Not Rare](https://extrapelvicnotrare.org/)
+    - 501(c)(3) nonprofit dedicated to education and advocacy for endometriosis as a disease with body-wide lesion potential
+- Thoracic
+  - [Thoracic Endometriosis - Center for Endometriosis Care](https://www.centerforendo.com/thoracic-endometriosis)
+    - Guide from a leading thoracic endometriosis treatment centre with free downloadable patient resource
+- Bowel
+  - [Endometriosis and the Bowel - Endometriosis UK](https://www.endometriosis-uk.org/endometriosis-and-bowel)
+    - Covers superficial vs. deep bowel endometriosis, symptoms, surgical options, and downloadable information pack
+- Bladder and Urinary Tract
+  - [Endometriosis and the Bladder - Endometriosis UK](https://www.endometriosis-uk.org/endometriosis-and-bladder)
+    - Covers superficial and deep bladder endometriosis, symptoms, diagnosis, and surgical treatment options
+- Diaphragmatic
+  - [Diaphragmatic Endometriosis - Medical News Today](https://www.medicalnewstoday.com/articles/321412)
+    - Patient-facing guide covering symptoms, diagnosis, and treatment of endometriosis on the diaphragm
+- Sciatic
+  - [Sciatic Endometriosis: Symptoms, Diagnosis and Treatment](https://drseckin.com/endometriosis-sciatic-region/)
+    - Guide covering cyclical leg pain, MR neurography diagnosis, and laparoscopic treatment for sciatic endometriosis
 
 ## Medical Research
 
@@ -793,6 +773,22 @@ Active Clinical Studies:
   - First standalone Canadian clinical practice guideline specifically for adenomyosis diagnosis and management, covering imaging criteria, medical therapy, and surgical options
 - [DGGG/OEGGG/SGGG S2k Guideline: Diagnosis and Treatment of Endometriosis](https://register.awmf.org/de/leitlinien/detail/015-045) (Germany/Austria/Switzerland, 2025)
   - Revised S2k guideline with 25 statements and 73 recommendations based on systematic review and consensus of 37 professional associations. Emphasizes individualized, symptom-oriented diagnosis and multimodal treatment
+- [ESHRE Guideline on Endometriosis](https://www.eshre.eu/guideline/endometriosis) (2022, updated)
+  - European guideline with 109 recommendations on diagnosis, treatment, recurrence, and special populations
+- [ESHRE Endometriosis Patient Leaflet](https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-guideline/Patient-version)
+  - Patient-friendly version of the ESHRE guideline available in multiple languages
+- [RANZCOG Australian Living Evidence Guideline: Endometriosis](https://ranzcog.edu.au/news/australian-living-evidence-guideline-endometriosis/) (2025, living)
+  - Australia's national living evidence guideline covering diagnosis, hormonal treatment, and multidisciplinary management
+- [NICE NG73 - Endometriosis: Diagnosis and Management](https://www.nice.org.uk/guidance/ng73) (2017, updated 2024)
+  - UK national guideline covering diagnosis, referral pathways, pharmacological, non-pharmacological, and surgical management
+- [ESHRE/ESGE/WES Good Practice Recommendations on Adenomyosis](https://www.eshre.eu/Adenomyosis-guideline)
+  - International consensus recommendations on adenomyosis terminology, classification, and diagnosis
+- [Cochrane Gynaecology and Fertility - Endometriosis Reviews](https://cgf.cochrane.org/news/endometriosis-awareness-month-2023)
+  - Hub linking to 20+ Cochrane systematic reviews on endometriosis treatments and diagnostic accuracy
+- [#Enzian Classification System](https://endometriose-sef.de/en/activities/classifications/enzian/)
+  - Comprehensive classification covering superficial, ovarian, deep, and extragenital endometriosis in a single framework
+- [BSGE Accredited Endometriosis Centres](https://www.bsge.org.uk/centre/category/accredited-centres/)
+  - Directory of 83 specialist endometriosis centres across the UK, searchable by hospital or postcode
 
 ## Emerging Biotech
 
@@ -819,6 +815,14 @@ Active Clinical Studies:
   - Largest US nonprofit for infertility support, providing peer support groups, insurance advocacy, legislative action, and educational resources relevant to Endometriosis-related infertility
 - [Cleveland Clinic - Fertility Preservation Timing for Endometriosis](https://my.clevelandclinic.org/health/articles/fertility-preservation-endometriosis)
   - Clinical guide on when to consider fertility preservation in Endometriosis, covering optimal timing relative to surgery, age-based decision frameworks, and available options
+- [Endometriosis Fertility Index (EFI)](https://www.fertstert.org/article/s0015-0282(09)03714-5/fulltext)
+  - Validated 0-10 scoring tool predicting pregnancy rates after endometriosis surgery without IVF (Adamson & Pasta 2010)
+- [Fertility Europe - Atlas of Fertility Treatment Policies 2024](https://fertilityeurope.eu/atlas2024/)
+  - Traffic-light map scoring 49 countries on fertility treatment access, funding, and legal frameworks
+- [The Miscarriage Association](https://www.miscarriageassociation.org.uk/)
+  - UK charity offering helpline, live chat, and support groups for anyone affected by miscarriage, ectopic, or molar pregnancy
+- [Gateway Women](https://gateway-women.com/)
+  - Global support network for involuntarily childless women with online community, local meetups, and practitioner directory
 
 ## Pregnancy and Obstetric Complications
 
@@ -873,6 +877,8 @@ Active Clinical Studies:
   - UK charity supporting women with premature ovarian insufficiency (POI), which can co-occur with Endometriosis treatment; offers peer support, medical information, and fertility guidance
 - [iCareBetter - HRT Navigation Guide for Endometriosis](https://icarebetter.com/endometriosis/education/hrt-navigation/)
   - Patient-facing guide on navigating hormone replacement therapy decisions for Endometriosis patients approaching or in menopause
+- [Women's Health Concern - Surgical Menopause Factsheets](https://www.womens-health-concern.org/help-and-advice/factsheets/)
+  - Patient arm of the British Menopause Society with fact sheets on surgical menopause, HRT guidance, and long-term health risks
 
 ## Sexual Health and Intimacy
 
@@ -897,6 +903,14 @@ Active Clinical Studies:
   - Maps the landscape of digital health technologies for Endometriosis pain management as emerging nonpharmacological alternatives
 - [Lyv Endo](https://play.google.com/store/apps/details?id=healthcare.lyv.app)
   - CE-marked digital therapeutic medical device from France with 250+ resources across 5 pillars (disease knowledge, nutrition, physical activity, well-being, emotional/sexual life); in clinical trial (NCT07175857)
+- [Endometriosis Pain Flare Plan](https://lotusendo.com/answers/what-should-a-pain-flare-plan-include-and-when-is-urgent-care-needed)
+  - Clinician-reviewed guide to building a personal flare plan with red flag criteria for when to seek urgent care
+- [What to Tell the ER About Endometriosis](https://lotusendo.com/answers/what-should-i-tell-er-staff-about-my-endometriosis)
+  - Practical guide for communicating with ER staff about endometriosis - what records to bring and how to describe symptoms
+- [Pain Science Education for Pelvic Pain](https://endometriosisaustralia.org/pain-science-education-for-pelvic-pain/)
+  - Explainer on how chronic pelvic pain sensitises the nervous system and why pain severity does not correlate with disease severity
+- [Pelvic Pain Foundation of Australia](https://www.pelvicpain.org.au/)
+  - Non-profit providing patient guides, stretching programs in 17 languages, and clinician education for pelvic pain
 
 ### Bladder and Interstitial Cystitis Resources
 
@@ -1180,14 +1194,11 @@ Military and Veterans
 
 ### Americas and Caribbean
 
-- [The Endometriosis Network Canada](https://endometriosisnetwork.com/)
-  - Community that supports the diverse needs of every unique Endometriosis journey.
-- [The Endometriosis Coalition](https://www.theendo.co/)
-  - Non-profit aiming to raise awareness, promote reliable education and increase research funding for Endometriosis
-- [Worldwide Endometriosis March](https://endomarch.org/)
-  - Largest, internationally-coordinated Endometriosis coalition in the world
-- [EndoAct Canada](https://endoact.ca/)
-  - Policy-focused advocacy toolkit enabling Canadians to contact elected officials about Endometriosis. Provides template emails, petition tools, and research-backed policy positions
+- Caribbean
+  - [Barbados Association of Endometriosis & PCOS (BAEP)](https://endoandpcosbb.com/)
+    - Registered Barbados nonprofit providing awareness, education, and support for endometriosis and PCOS across the Caribbean
+  - [Trinidad & Tobago Endometriosis Association](https://www.endott.org/)
+    - Patient advocacy organization in Port-of-Spain providing support, awareness, and education about endometriosis
 
 ### Africa
 
@@ -1202,25 +1213,18 @@ Military and Veterans
 - Pan-Africa:
   - [Pan African Society of Endometriosis (PASE)](https://pase.africa/)
     - Continental organization bringing together doctors, clinicians, researchers, and advocates to improve Endometriosis awareness, early diagnosis, and care across Africa
+- South Africa
+  - [SADAG - South African Depression and Anxiety Group](https://www.sadag.org/)
+    - South Africa's largest mental health organization; operates the national 24/7 Suicide Crisis Helpline: 0800 567 567
 
 ### APAC & Australia/New Zealand
 
-- [Endometriosis Australia](https://endometriosisaustralia.org/)
-  - Advocacy, funding, education
-- [Endometriosis New Zealand](https://nzendo.org.nz/)
-  - Provides support, education, and advocacy for those affected by Endometriosis in New Zealand
-- [QENDO](https://qendo.org.au/)
-  - Queensland-based Endometriosis support and advocacy organization
-- [EndoActive Australia & NZ](https://endoactive.org.au/)
-  - Patient-led advocacy organization for Endometriosis awareness and support across Australia and New Zealand
-- [Centre for Endometriosis & Fibroids (Singapore)](https://endofibroid.com.sg/)
-  - Offers support and resources for individuals with Endometriosis, fibroids and Adenomyosis in Singapore
-- [Pang Man Wah Selina Clinic](https://www.finddoc.com/en/doctors/pang-man-wah-selina-2265)
-  - Focuses on raising awareness and providing support for Endometriosis patients in Hong Kong. Dr. Pang Man Wah Selina reviewed "Endometriosis | The Silent Women's Health Crisis of Our Time"
-- [Indian Centre for Endometriosis (ICE)](https://www.endometriosis-india.com/)
-  - Dedicated to supporting and educating individuals with Endometriosis in India; Multi disciplinary approach to the disease by involving various specialties such as gynecological endoscopy, fertility specialists, colorectal surgeons, pain management specialists as well as pelvic floor physiotherapists.
-- [Endometriosis Society India](https://endosocind.org/)
-  - National organization providing support and education for Endometriosis patients in India
+- Singapore
+  - [E for Endometriosis](https://www.endosupport.sg/)
+    - Singapore's first accredited endometriosis nonprofit; runs support groups, quarterly live streams, and educational content
+- India
+  - [Endometriosis Foundation of India](https://endofoundindia.org/)
+    - India's pioneering patient advocacy organization for endometriosis awareness, free surgery programs, and patient support
 
 ### MENA (Middle East and North Africa)
 
@@ -1276,13 +1280,26 @@ Military and Veterans
 - Sweden
   - [Endometriosföreningen](https://www.endometriosforeningen.com/)
     - Focuses on raising awareness and providing support for Endometriosis patients in Sweden
+- Wales
+  - [Fair Treatment for the Women of Wales](https://ftww.org.uk/)
+    - Wales-only patient-led charity campaigning for improved endometriosis care and women's health equality
+- Turkey
+  - [Endo Turkiye](https://endoturkiye.org/)
+    - Turkey's first endometriosis patient solidarity association providing awareness, education, and support
+  - [Endometriozis ve Adenomyozis Dernegi](https://endometriozisdernegi.org/)
+    - Turkish NGO raising awareness about endometriosis and adenomyosis; published Turkey's clinical management guideline
 
 ### LATAM
 
-- [Expertos en Endometriosis EndoLATAM](https://www.endolatam.com)
-  - Comunidad de médicos certificados en Endometriosis en Latinoamérica
-- [Colombian Association of Endometriosis & Infertility (Team Colombia)](https://www.instagram.com/bienestarmenstrual/)
-  - Passed a historic, first of its kind, Endometriosis Bill in Colombia
+- Brazil
+  - [SBE - Sociedade Brasileira de Endometriose](https://www.sbendometriose.com.br/)
+    - Brazilian Society of Endometriosis promoting awareness, professional education, and patient outreach across Brazil
+- Mexico
+  - [Endometriosis Mexico](https://endometriosismexico.com/)
+    - Mexican nonprofit with ~1,500 members and a Medical Council of 20 specialists; focuses on awareness and patient referral
+- Argentina
+  - [Sociedad Argentina de Endometriosis](https://www.saendometriosis.com.ar/)
+    - Argentine professional society dedicated to improving quality of life for women with endometriosis through research and clinical practice
 
 </details>
 
@@ -1364,6 +1381,8 @@ Military and Veterans
   - Australian College of Nursing professional development program for nurses on Endometriosis recognition, management, and patient support
 - [CEC School Nurse Endometriosis Initiative](https://www.centerforendo.com/school-nurse-initiative)
   - Center for Endometriosis Care program training school nurses to recognize Endometriosis symptoms in adolescents for earlier referral
+- [#Enzian Classification Explainer](https://endometriose.app/en/endometriosis-classifications-rasrm-enzian-and-enzian/)
+  - Accessible explainer of endometriosis classification systems including the 2021 #Enzian system for patients and clinicians
 
 ### Podcasts
 
@@ -1483,6 +1502,46 @@ Japanese
   - Japan Endometriosis Association providing patient support, education, and advocacy in Japanese
 - [Japan Society of Endometriosis](https://www.jse-endo.org/)
   - Japanese academic society for Endometriosis research, clinical guidelines, and continuing medical education
+
+Dutch
+
+- [Thuisarts.nl - Endometriose](https://www.thuisarts.nl/endometriose)
+  - Dutch family medicine patient portal with evidence-based endometriosis information including symptoms, treatment, and fertility
+
+Polish
+
+- [Medycyna Praktyczna - Endometrioza](https://www.mp.pl/pacjent/ginekologia/choroby/88290,endometrioza)
+  - Authoritative Polish medical reference providing patient-facing endometriosis information
+
+Norwegian
+
+- [Helsenorge.no - Endometriose](https://www.helsenorge.no/sykdom/underliv/endometriose/)
+  - Norway's national public health portal page on endometriosis maintained by the national competence centre
+
+Korean
+
+- [KDCA National Health Portal - Endometriosis](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6283)
+  - Official Korean government health information page on endometriosis covering definition, symptoms, diagnosis, and treatment
+
+Chinese
+
+- [WHO Endometriosis Fact Sheet (Chinese)](https://www.who.int/zh/news-room/fact-sheets/detail/endometriosis)
+  - World Health Organization's official Chinese-language endometriosis fact sheet covering prevalence, symptoms, and impact
+
+Hindi
+
+- [MSD Manual - Endometriosis (Hindi)](https://www.msdmanuals.com/hi/home/women-s-health-issues/endometriosis/endometriosis)
+  - MSD (Merck) Manual consumer version in Hindi; comprehensive endometriosis information including causes, stages, and treatment
+
+Turkish
+
+- [Endo Turkiye - Endometriozis Bilgilendirme](https://endoturkiye.org/)
+  - Turkey's first endometriosis patient solidarity association providing awareness and education in Turkish
+
+Swedish
+
+- [ESHRE Endometriosis Patient Guideline (Swedish)](https://www.eshre.eu/-/media/sitecore-files/Guidelines/Endometriosis/ESHRE-ENDOMETRIOS-patient-Guideline_SVENSKA.pdf)
+  - Official Swedish translation of the ESHRE patient guideline, translated by Endometriosforeningen Sverige
 
 ## Patient Registries and Research Participation
 

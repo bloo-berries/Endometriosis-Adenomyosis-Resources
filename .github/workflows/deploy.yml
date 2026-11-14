@@ -39,11 +39,35 @@ jobs:
       - name: Build site
         run: python build.py
 
-      - name: Check links
-        uses: lycheeverse/lychee-action@v1
-        with:
-          args: --no-progress --exclude fonts.googleapis.com --exclude formspree.io --exclude 'localhost' './dist/**/*.html'
-          fail: false
+      - name: Check internal links
+        run: |
+          # Fail the build on broken internal links (href starting with /)
+          # External links are checked weekly by link-check.yml
+          python3 -c "
+          import os, re, sys
+          broken = []
+          dist = 'dist'
+          for root, dirs, files in os.walk(dist):
+              for f in files:
+                  if not f.endswith('.html'):
+                      continue
+                  path = os.path.join(root, f)
+                  with open(path) as fh:
+                      html = fh.read()
+                  for m in re.finditer(r'href=\"(/[^\"#?]*)', html):
+                      target = m.group(1).rstrip('/')
+                      # Check if target exists as file or directory with index.html
+                      full = os.path.join(dist, target.lstrip('/'))
+                      if not (os.path.isfile(full) or os.path.isfile(full + '.html') or os.path.isfile(os.path.join(full, 'index.html'))):
+                          rel = os.path.relpath(path, dist)
+                          broken.append(f'  {rel}: {m.group(1)}')
+          if broken:
+              print(f'Found {len(broken)} broken internal link(s):')
+              for b in broken:
+                  print(b)
+              sys.exit(1)
+          print('All internal links OK')
+          "
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

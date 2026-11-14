@@ -188,6 +188,6 @@ It can be progressive without treatment, but this is not universal. Menopause ma
 <details>
 <summary>What support is available for people with Endometriosis?</summary>
 
-Online communities, advocacy organizations, mental health resources, and peer support groups. See [Education & Community](/education/) and [Support & Advocacy](/resources/).
+Online communities, advocacy organizations, mental health resources, and peer support groups. See [Education & Community](/education/) for the full list.
 
 </details>

@@ -185,6 +185,39 @@
           "tags": [],
           "og_title": null,
           "og_description": null
+        },
+        {
+          "title": "German Certified Endometriosis Centres",
+          "url": "https://www.endometriose-vereinigung.de/zertifizierte-einrichtungen/",
+          "description": "Searchable directory of 100+ certified endometriosis centres across Germany with QuEndo quality seal ratings",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "IPPS - Find a Pelvic Pain Provider",
+          "url": "https://www.pelvicpain.org/Find-a-Provider",
+          "description": "International Pelvic Pain Society directory of member healthcare professionals specializing in pelvic pain",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "Pelvic Global Provider Directory",
+          "url": "https://directory.pelvicglobal.com/",
+          "description": "Largest global pelvic health directory searchable by specialty including pelvic pain, sexual health, and gender-affirming care",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
         }
       ]
     },
@@ -400,17 +433,6 @@
               "title": "GenomesDAO",
               "url": "https://genomes.io/",
               "description": "Genomes.io provides a private and secure DNA data vault",
-              "added": "2026-09-02",
-              "last_verified": null,
-              "status": "ok",
-              "tags": [],
-              "og_title": null,
-              "og_description": null
-            },
-            {
-              "title": "Nebula Genomics",
-              "url": "https://nebula.org/",
-              "description": "Nebula Genomics offers secure storage and analysis of whole genome sequencing data",
               "added": "2026-09-02",
               "last_verified": null,
               "status": "ok",
@@ -702,6 +724,83 @@
           "tags": [],
           "og_title": null,
           "og_description": null
+        },
+        {
+          "title": "Find A Helpline",
+          "url": "https://findahelpline.com/",
+          "description": "Global directory of verified crisis helplines in 175+ countries; search by country and topic",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "Telefonseelsorge (Germany)",
+          "url": "https://www.telefonseelsorge.de/",
+          "description": "Germany's 24/7 free anonymous crisis helpline: 0800 111 0 111 / 0800 111 0 222",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "3114 - National Suicide Prevention (France)",
+          "url": "https://www.3114.fr/",
+          "description": "France's national 24/7 suicide prevention line (dial 3114), free and confidential",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "Telefono de la Esperanza (Spain)",
+          "url": "https://telefonodelaesperanza.org/",
+          "description": "Spain's 24/7 emotional support and crisis line (717 003 717); also dial 024 for suicide prevention",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "TELL Japan (Tokyo English Life Line)",
+          "url": "https://telljp.com/",
+          "description": "Japan's free confidential English-language crisis counselling: 03-5774-0992, daily 9am-11pm",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "SADAG (South Africa)",
+          "url": "https://www.sadag.org/",
+          "description": "South Africa's largest mental health organisation; 24/7 Suicide Crisis Helpline: 0800 567 567",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "CVV - Centro de Valorizacao da Vida (Brazil)",
+          "url": "https://www.cvv.org.br/",
+          "description": "Brazil's 24/7 free emotional support and suicide prevention service: dial 188",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
         }
       ]
     },
@@ -830,8 +929,414 @@
     {
       "id": "potential-co-morbidities",
       "title": "Potential Co-morbidities",
-      "type": "raw",
-      "content": "\n### Data Source\n\nDe-identified EHRs using OMOP Common Data Model\n\n### Research Foundation\n\n<details>\n  <summary>Click to expand Key Findings</summary>\n\n- **661 significantly enriched conditions** identified at UCSF\n- **302 conditions replicated** across independent datasets (45% validation rate)\n- **Strong correlation strength:** Pearson r = 0.864 between datasets\n- **Patient clustering** reveals distinct subgroups requiring personalized treatment approaches\n\n</details>\n\n### Comorbidity Categories\n\n<details>\n  <summary>Click to expand Comorbidity Categories</summary>\n\n#### Gynecological Conditions (Strongest Associations)\n\n| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |\n| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |\n| [**Uterine adenomyosis**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                          | **80.6%**                   | -                         | **Very High**                             | **80.6%**             | **OR = 181 (strongest association identified)**  |\n| [**Pelvic peritoneal adhesions**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                  | **Significant**             | -                         | **Very High**                             | **Significant**       | **OR = 51.1**                                     |\n| [**Crohn's disease**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                              | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Inflammatory bowel condition with significant overlap** |\n| [**Noninflammatory disorders of female genital organs**](https://www.sciencedirect.com/science/article/pii/S2666379125003180) | **Significant**        | -                         | **Very High**                             | **Significant**       | **OR = 30.2**                                     |\n| Endometriosis                                    | -                           | 91.1%                     | High                                      | 91.1%                 | High co-occurrence with adenomyosis               |\n| [Uterine Leiomyoma (Fibroids)](https://en.wikipedia.org/wiki/Uterine_fibroid)                     | Significant                 | Significant               | Moderate                                  | Significant           | Common in both conditions                         |\n| Benign Ovarian Tumors                            | Significant                 | Significant               | Moderate                                  | Significant           | Common in both conditions                         |\n| [Polycystic Ovarian Syndrome (PCOS)](https://en.wikipedia.org/wiki/Polycystic_ovary_syndrome)               | Strong association          | -                         | Moderate                                  | Significant           | More common with Endometriosis                    |\n| Infertility                                      | Common                      | Common                    | High                                      | Common                | Can affect fertility in both conditions           |\n\n#### Gastrointestinal Disorders\n\n| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |\n| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |\n| [**Crohn's disease**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                              | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Inflammatory bowel condition with significant overlap** |\n| [Irritable Bowel Syndrome](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                         | Common                      | -                         | Moderate                                  | Common                | Differentiation via Rome IV criteria essential; gut-directed therapy improves overall quality of life |\n| [Gastroesophageal Reflux Disease (GERD)](https://www.ncbi.nlm.nih.gov/books/NBK56049/)           | Common                      | -                         | Moderate                                  | Common                | Frequently observed in Endometriosis              |\n\n#### Neurological Conditions\n\n| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |\n| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |\n| [**Migraine**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                                     | **Common**                  | -                         | **Moderate**                              | **Common**            | **Temporal persistence before/after diagnosis; shared biological pathways** |\n| [Small Fiber Neuropathy (SFN)](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                    | 30%                         | -                         | High                                      | 30%                   | Emerging link in 30% of Endometriosis cases; skin biopsy–confirmed SFN may underlie chronic pelvic pain |\n| [Sciatica](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                                         | Can occur                   | -                         | Low                                       | Rare                  | Due to nerve compression or inflammation          |\n| [Referred Shoulder Pain](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                           | Can occur                   | -                         | Low                                       | Rare                  | Possibly linked to diaphragmatic Endometriosis    |\n\n#### Mental Health Comorbidities\n\n| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |\n| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |\n| [**Depression**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                                   | **Common**                  | -                         | **High**                                  | **Common**            | **Common comorbidity requiring integrated care**  |\n| [**Anxiety disorders**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                            | **Significant**             | -                         | **High**                                  | **Significant**       | **Significant association affecting treatment outcomes** |\n| Anxiety and Depression                           | Common                      | Common                    | High                                      | Common                | Mental health impacts in both conditions          |\n\n#### Autoimmune & Inflammatory Conditions\n\n| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |\n| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |\n| [**Multiple autoimmune conditions**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)               | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Strong correlations supporting immune dysfunction theories** |\n| [Autoimmune Disorders](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                             | Increased risk              | -                         | Moderate                                  | Increased risk        | Association noted with Endometriosis              |\n| [Autoimmune Thyroiditis](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                           | -                           | 25%                       | Moderate                                  | 25%                   | 25% prevalence in adenomyosis; routine thyroid panels recommended |\n| [Thyroid Disorders](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                                | Increased risk              | -                         | Moderate                                  | Increased risk        | Higher prevalence of hypothyroidism               |\n| [Mast Cell Activation Syndrome (MCAS)](https://www.ncbi.nlm.nih.gov/books/NBK56049/)             | Up to 20%                   | -                         | 10-20%                                    | Up to 20%             | Up to 20% co-occurrence; antihistamine therapy can ameliorate pelvic pain |\n\n#### Respiratory & Allergic Conditions\n\n| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |\n| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |\n| [Asthma](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                                           | Increased risk              | -                         | Moderate                                  | Increased risk        | Possibly due to shared inflammatory pathways      |\n| [Allergies](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                                        | Increased risk              | -                         | Moderate                                  | Increased risk        | Higher incidence reported                         |\n\n#### Novel & Unexpected Associations\n\n| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |\n| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |\n| [**Eye-related diseases**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                         | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Previously underrecognized association**       |\n| [**Certain cancers**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                              | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Specific cancer types with increased risk**    |\n| [**Asthma**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                                       | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Respiratory condition with significant correlation** |\n| [**Skin disorders**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                               | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Dermatological manifestations identified**      |\n| [**Renal disorders**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                              | **Significant**             | -                         | **Moderate**                              | **Significant**       | **Kidney-related conditions noted**              |\n\n#### Protective Associations (Novel Finding)\n\n| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |\n| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |\n| [**Hyperlipidemia**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                               | **Reduced**                 | -                         | **Protective**                            | **Significant**       | **OR = 0.67 (protective effect); statin therapy may offer benefits** |\n| [**Mixed hyperlipidemia**](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                         | **Reduced**                 | -                         | **Protective**                            | **Significant**       | **OR = 0.67; potential therapeutic avenue**      |\n| [Hypercholesterolemia](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                             | Significant                 | Significant               | Moderate                                  | Varies                | Associated with both conditions                   |\n| [Hyperlipidemia](https://www.sciencedirect.com/science/article/pii/S2666379125003180)                                   | Significant                 | Significant               | Moderate                                  | Varies                | Associated with both conditions                   |\n\n#### Other Established Comorbidities\n\n| Comorbidity                                      | Prevalence in Endometriosis | Prevalence in Adenomyosis | Likelihood Rate                           | Population Percentage | Notes                                             |\n| ------------------------------------------------ | --------------------------- | ------------------------- | ----------------------------------------- | --------------------- | ------------------------------------------------- |\n| [Anemia](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                                           | Less prevalent              | More prevalent            | Low in Endometriosis, High in adenomyosis | Varies                | Iron deficiency anemia more common in adenomyosis |\n| [Chronic Pelvic Pain](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                              | Common                      | Common                    | High                                      | Common                | Major symptom in both conditions                  |\n| [Postural Orthostatic Tachycardia Syndrome (POTS)](https://www.ncbi.nlm.nih.gov/books/NBK56049/) | 10-20%                      | -                         | 10-20%                                    | 10-20%                | Higher prevalence in Endometriosis                |\n| [Hypermobile Ehlers Danlos Syndrome (hEDS)](https://www.ncbi.nlm.nih.gov/books/NBK56049/)        | 10-20%                      | -                         | 10-20%                                    | 10-20%                | Higher prevalence in Endometriosis                |\n| [Interstitial Cystitis](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                            | Common                      | -                         | Moderate                                  | Common                | Often co-occurs with Endometriosis                |\n| [Fibromyalgia](https://www.ncbi.nlm.nih.gov/books/NBK56049/)                                     | Common                      | -                         | Moderate                                  | Common                | Contributing to widespread pain                   |\n\n</details>\n\n### Clinical Implications\n\n#### Novel Therapeutic Avenues\n\n- **Statin therapy:** Based on protective lipid associations (OR = 0.67)\n- **Migraine medications:** Shared pathway treatments for neurological symptoms\n- **Multi-target approaches:** Addressing systemic inflammation across affected systems"
+      "type": "grouped",
+      "group_style": "list",
+      "groups": [
+        {
+          "label": "Research Foundation",
+          "entries": [
+            {
+              "title": "Endometriosis Co-morbidity Study (UCSF)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2666379125003180",
+              "description": "Large-scale study identifying 661 significantly enriched conditions in endometriosis patients using de-identified EHRs and OMOP data model; 302 conditions replicated across independent datasets",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            },
+            {
+              "title": "Comorbidity Profiles of Endometriosis (NCBI)",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK56049",
+              "description": "NIH comprehensive reference on endometriosis comorbidity patterns and patient subgroup clustering",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Gynecological Conditions",
+          "entries": [
+            {
+              "title": "Uterine Fibroids",
+              "url": "https://en.wikipedia.org/wiki/Uterine_fibroid",
+              "description": "Overview of uterine fibroids, which co-occur frequently with endometriosis",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            },
+            {
+              "title": "PCOS Awareness Association",
+              "url": "https://www.pcosaa.org/",
+              "description": "Patient education, specialist search tool, and annual conference for polycystic ovary syndrome",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Autoimmune and Inflammatory",
+          "entries": [
+            {
+              "title": "The Ehlers-Danlos Society",
+              "url": "https://www.ehlers-danlos.com/",
+              "description": "Global organization for hypermobile EDS and hypermobility spectrum disorders; research, education, and community support",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            },
+            {
+              "title": "Mast Cell Action",
+              "url": "https://www.mastcellaction.org/",
+              "description": "UK charity providing evidence-based mast cell activation syndrome (MCAS) information, clinical resources, and peer support",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Neurological and Pain",
+          "entries": [
+            {
+              "title": "American Migraine Foundation",
+              "url": "https://americanmigrainefoundation.org/",
+              "description": "Patient resource library covering chronic and menstrual migraine with provider directory and research registry",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            },
+            {
+              "title": "National Fibromyalgia Association",
+              "url": "https://www.fmaware.org/",
+              "description": "Patient education, support groups, and Fibromyalgia AWARE Magazine for the fibromyalgia community",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Autonomic and Cardiovascular",
+          "entries": [
+            {
+              "title": "Dysautonomia International",
+              "url": "https://www.dysautonomiainternational.org/",
+              "description": "Non-profit funding POTS research and providing patient education on all forms of dysautonomia",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Bladder and Pelvic",
+          "entries": [
+            {
+              "title": "Interstitial Cystitis Association",
+              "url": "https://www.ichelp.org/",
+              "description": "National US non-profit for interstitial cystitis and bladder pain syndrome with provider registry and support groups",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Hormonal",
+          "entries": [
+            {
+              "title": "International Association for Premenstrual Disorders (IAPMD)",
+              "url": "https://www.iapmd.org/",
+              "description": "Global non-profit with PMDD self-screening tool, provider directory, and peer support community",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adenomyosis-specific-resources",
+      "title": "Adenomyosis-Specific Resources",
+      "type": "grouped",
+      "group_style": "list",
+      "groups": [
+        {
+          "label": "Patient Guides",
+          "entries": [
+            {
+              "title": "Adenomyosis - NHS",
+              "url": "https://www.nhs.uk/conditions/adenomyosis/",
+              "description": "Official NHS patient information covering symptoms, diagnosis (ultrasound and MRI), and treatment options",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            },
+            {
+              "title": "Adenomyosis - Mayo Clinic (Diagnosis and Treatment)",
+              "url": "https://www.mayoclinic.org/diseases-conditions/adenomyosis/diagnosis-treatment/drc-20369143",
+              "description": "Patient guide to imaging-based diagnosis and treatment options including hormonal therapy and surgery",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            },
+            {
+              "title": "Adenomyosis - Jean Hailes for Women's Health",
+              "url": "https://www.jeanhailes.org.au/health-topics/ovaries-and-uterus/adenomyosis/",
+              "description": "Australian patient-focused guide covering symptoms, causes, diagnosis, and treatments for adenomyosis",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            },
+            {
+              "title": "Adenomyosis - Healthdirect Australia",
+              "url": "https://www.healthdirect.gov.au/adenomyosis",
+              "description": "Australian government health portal with adenomyosis stages, symptoms, and treatment information",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Patient Organizations",
+          "entries": [
+            {
+              "title": "Adenomyosis Advice Association",
+              "url": "https://www.adenomyosisadviceassociation.com/",
+              "description": "UK-based organization offering advice, support, and information; creators of April is Adenomyosis Awareness Month",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            },
+            {
+              "title": "Adenomyosis Advice Association - HealthUnlocked Community",
+              "url": "https://healthunlocked.com/adenomyosisadviceassociation",
+              "description": "Active online community forum for adenomyosis patients, moderated by the Adenomyosis Advice Association",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            },
+            {
+              "title": "QENDO Australia",
+              "url": "https://www.qendo.org.au/",
+              "description": "Australian organization providing free support and programs for people with endometriosis, adenomyosis, and PCOS",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Treatment Research",
+          "entries": [
+            {
+              "title": "UAE for Adenomyosis: Systematic Review (2026)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13373142/",
+              "description": "Systematic review of 22 studies (1,701 patients) concluding uterine artery embolisation is safe and effective for adenomyosis",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            },
+            {
+              "title": "HIFU for Adenomyosis: Selection, Efficacy, Safety and Fertility",
+              "url": "https://obgyn.onlinelibrary.wiley.com/doi/full/10.1111/aogs.13159",
+              "description": "Review of high-intensity focused ultrasound for adenomyosis covering patient selection, outcomes, and fertility",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            },
+            {
+              "title": "Fertility-Sparing Adenomyosis Surgery: Systematic Review",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595728/",
+              "description": "Meta-analysis of 19 studies reporting 47.4% clinical pregnancy rate and 36.5% live birth rate after fertility-sparing surgery",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extrapelvic-endometriosis",
+      "title": "Extrapelvic Endometriosis",
+      "type": "grouped",
+      "group_style": "list",
+      "groups": [
+        {
+          "label": "General",
+          "entries": [
+            {
+              "title": "Extrapelvic Endometriosis Guide - Endometriosis Network Canada",
+              "url": "https://endometriosisnetwork.com/endo-hub/extrapelvic-endometriosis-a-guide-for-people-living-with-endometriosis/",
+              "description": "Comprehensive patient guide covering diagnosis, treatment, and awareness of endometriosis outside the pelvis",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            },
+            {
+              "title": "Extrapelvic Not Rare",
+              "url": "https://extrapelvicnotrare.org/",
+              "description": "501(c)(3) nonprofit dedicated to education and advocacy for endometriosis as a disease with body-wide lesion potential",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Thoracic",
+          "entries": [
+            {
+              "title": "Thoracic Endometriosis - Center for Endometriosis Care",
+              "url": "https://www.centerforendo.com/thoracic-endometriosis",
+              "description": "Guide from a leading thoracic endometriosis treatment centre with free downloadable patient resource",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Bowel",
+          "entries": [
+            {
+              "title": "Endometriosis and the Bowel - Endometriosis UK",
+              "url": "https://www.endometriosis-uk.org/endometriosis-and-bowel",
+              "description": "Covers superficial vs. deep bowel endometriosis, symptoms, surgical options, and downloadable information pack",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Bladder and Urinary Tract",
+          "entries": [
+            {
+              "title": "Endometriosis and the Bladder - Endometriosis UK",
+              "url": "https://www.endometriosis-uk.org/endometriosis-and-bladder",
+              "description": "Covers superficial and deep bladder endometriosis, symptoms, diagnosis, and surgical treatment options",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Diaphragmatic",
+          "entries": [
+            {
+              "title": "Diaphragmatic Endometriosis - Medical News Today",
+              "url": "https://www.medicalnewstoday.com/articles/321412",
+              "description": "Patient-facing guide covering symptoms, diagnosis, and treatment of endometriosis on the diaphragm",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Sciatic",
+          "entries": [
+            {
+              "title": "Sciatic Endometriosis: Symptoms, Diagnosis and Treatment",
+              "url": "https://drseckin.com/endometriosis-sciatic-region/",
+              "description": "Guide covering cyclical leg pain, MR neurography diagnosis, and laparoscopic treatment for sciatic endometriosis",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "medical-research",
@@ -963,6 +1468,97 @@
           "og_title": null,
           "og_description": null,
           "suffix": "(Germany/Austria/Switzerland, 2025)"
+        },
+        {
+          "title": "ESHRE Guideline on Endometriosis",
+          "url": "https://www.eshre.eu/guideline/endometriosis",
+          "description": "European guideline with 109 recommendations on diagnosis, treatment, recurrence, and special populations",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null,
+          "suffix": "(2022, updated)"
+        },
+        {
+          "title": "ESHRE Endometriosis Patient Leaflet",
+          "url": "https://www.eshre.eu/Guidelines-and-Legal/Guidelines/Endometriosis-guideline/Patient-version",
+          "description": "Patient-friendly version of the ESHRE guideline available in multiple languages",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "RANZCOG Australian Living Evidence Guideline: Endometriosis",
+          "url": "https://ranzcog.edu.au/news/australian-living-evidence-guideline-endometriosis/",
+          "description": "Australia's national living evidence guideline covering diagnosis, hormonal treatment, and multidisciplinary management",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null,
+          "suffix": "(2025, living)"
+        },
+        {
+          "title": "NICE NG73 - Endometriosis: Diagnosis and Management",
+          "url": "https://www.nice.org.uk/guidance/ng73",
+          "description": "UK national guideline covering diagnosis, referral pathways, pharmacological, non-pharmacological, and surgical management",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null,
+          "suffix": "(2017, updated 2024)"
+        },
+        {
+          "title": "ESHRE/ESGE/WES Good Practice Recommendations on Adenomyosis",
+          "url": "https://www.eshre.eu/Adenomyosis-guideline",
+          "description": "International consensus recommendations on adenomyosis terminology, classification, and diagnosis",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "Cochrane Gynaecology and Fertility - Endometriosis Reviews",
+          "url": "https://cgf.cochrane.org/news/endometriosis-awareness-month-2023",
+          "description": "Hub linking to 20+ Cochrane systematic reviews on endometriosis treatments and diagnostic accuracy",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "#Enzian Classification System",
+          "url": "https://endometriose-sef.de/en/activities/classifications/enzian/",
+          "description": "Comprehensive classification covering superficial, ovarian, deep, and extragenital endometriosis in a single framework",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "BSGE Accredited Endometriosis Centres",
+          "url": "https://www.bsge.org.uk/centre/category/accredited-centres/",
+          "description": "Directory of 83 specialist endometriosis centres across the UK, searchable by hospital or postcode",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
         }
       ]
     },
@@ -1085,6 +1681,50 @@
           "url": "https://my.clevelandclinic.org/health/articles/fertility-preservation-endometriosis",
           "description": "Clinical guide on when to consider fertility preservation in Endometriosis, covering optimal timing relative to surgery, age-based decision frameworks, and available options",
           "added": "2026-09-02",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "Endometriosis Fertility Index (EFI)",
+          "url": "https://www.fertstert.org/article/s0015-0282(09)03714-5/fulltext",
+          "description": "Validated 0-10 scoring tool predicting pregnancy rates after endometriosis surgery without IVF (Adamson & Pasta 2010)",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "Fertility Europe - Atlas of Fertility Treatment Policies 2024",
+          "url": "https://fertilityeurope.eu/atlas2024/",
+          "description": "Traffic-light map scoring 49 countries on fertility treatment access, funding, and legal frameworks",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "The Miscarriage Association",
+          "url": "https://www.miscarriageassociation.org.uk/",
+          "description": "UK charity offering helpline, live chat, and support groups for anyone affected by miscarriage, ectopic, or molar pregnancy",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "Gateway Women",
+          "url": "https://gateway-women.com/",
+          "description": "Global support network for involuntarily childless women with online community, local meetups, and practitioner directory",
+          "added": "2026-11-14",
           "last_verified": null,
           "status": "ok",
           "tags": [],
@@ -1356,6 +1996,17 @@
           "tags": [],
           "og_title": null,
           "og_description": null
+        },
+        {
+          "title": "Women's Health Concern - Surgical Menopause Factsheets",
+          "url": "https://www.womens-health-concern.org/help-and-advice/factsheets/",
+          "description": "Patient arm of the British Menopause Society with fact sheets on surgical menopause, HRT guidance, and long-term health risks",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
         }
       ]
     },
@@ -1469,6 +2120,50 @@
           "url": "https://play.google.com/store/apps/details?id=healthcare.lyv.app",
           "description": "CE-marked digital therapeutic medical device from France with 250+ resources across 5 pillars (disease knowledge, nutrition, physical activity, well-being, emotional/sexual life); in clinical trial (NCT07175857)",
           "added": "2026-09-02",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "Endometriosis Pain Flare Plan",
+          "url": "https://lotusendo.com/answers/what-should-a-pain-flare-plan-include-and-when-is-urgent-care-needed",
+          "description": "Clinician-reviewed guide to building a personal flare plan with red flag criteria for when to seek urgent care",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "What to Tell the ER About Endometriosis",
+          "url": "https://lotusendo.com/answers/what-should-i-tell-er-staff-about-my-endometriosis",
+          "description": "Practical guide for communicating with ER staff about endometriosis - what records to bring and how to describe symptoms",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "Pain Science Education for Pelvic Pain",
+          "url": "https://endometriosisaustralia.org/pain-science-education-for-pelvic-pain/",
+          "description": "Explainer on how chronic pelvic pain sensitises the nervous system and why pain severity does not correlate with disease severity",
+          "added": "2026-11-14",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "Pelvic Pain Foundation of Australia",
+          "url": "https://www.pelvicpain.org.au/",
+          "description": "Non-profit providing patient guides, stretching programs in 17 languages, and clinician education for pelvic pain",
+          "added": "2026-11-14",
           "last_verified": null,
           "status": "ok",
           "tags": [],
@@ -2707,6 +3402,35 @@
               "og_title": null,
               "og_description": null
             }
+          ],
+          "groups": [
+            {
+              "label": "Caribbean",
+              "entries": [
+                {
+                  "title": "Barbados Association of Endometriosis & PCOS (BAEP)",
+                  "url": "https://endoandpcosbb.com/",
+                  "description": "Registered Barbados nonprofit providing awareness, education, and support for endometriosis and PCOS across the Caribbean",
+                  "added": "2026-11-14",
+                  "last_verified": null,
+                  "status": "ok",
+                  "tags": [],
+                  "og_title": null,
+                  "og_description": null
+                },
+                {
+                  "title": "Trinidad & Tobago Endometriosis Association",
+                  "url": "https://www.endott.org/",
+                  "description": "Patient advocacy organization in Port-of-Spain providing support, awareness, and education about endometriosis",
+                  "added": "2026-11-14",
+                  "last_verified": null,
+                  "status": "ok",
+                  "tags": [],
+                  "og_title": null,
+                  "og_description": null
+                }
+              ]
+            }
           ]
         },
         {
@@ -2763,6 +3487,22 @@
                   "url": "https://pase.africa/",
                   "description": "Continental organization bringing together doctors, clinicians, researchers, and advocates to improve Endometriosis awareness, early diagnosis, and care across Africa",
                   "added": "2026-09-02",
+                  "last_verified": null,
+                  "status": "ok",
+                  "tags": [],
+                  "og_title": null,
+                  "og_description": null
+                }
+              ]
+            },
+            {
+              "label": "South Africa",
+              "entries": [
+                {
+                  "title": "SADAG - South African Depression and Anxiety Group",
+                  "url": "https://www.sadag.org/",
+                  "description": "South Africa's largest mental health organization; operates the national 24/7 Suicide Crisis Helpline: 0800 567 567",
+                  "added": "2026-11-14",
                   "last_verified": null,
                   "status": "ok",
                   "tags": [],
@@ -2864,6 +3604,40 @@
               "tags": [],
               "og_title": null,
               "og_description": null
+            }
+          ],
+          "groups": [
+            {
+              "label": "Singapore",
+              "entries": [
+                {
+                  "title": "E for Endometriosis",
+                  "url": "https://www.endosupport.sg/",
+                  "description": "Singapore's first accredited endometriosis nonprofit; runs support groups, quarterly live streams, and educational content",
+                  "added": "2026-11-14",
+                  "last_verified": null,
+                  "status": "ok",
+                  "tags": [],
+                  "og_title": null,
+                  "og_description": null
+                }
+              ]
+            },
+            {
+              "label": "India",
+              "entries": [
+                {
+                  "title": "Endometriosis Foundation of India",
+                  "url": "https://endofoundindia.org/",
+                  "description": "India's pioneering patient advocacy organization for endometriosis awareness, free surgery programs, and patient support",
+                  "added": "2026-11-14",
+                  "last_verified": null,
+                  "status": "ok",
+                  "tags": [],
+                  "og_title": null,
+                  "og_description": null
+                }
+              ]
             }
           ]
         },
@@ -3137,6 +3911,49 @@
                   "og_description": null
                 }
               ]
+            },
+            {
+              "label": "Wales",
+              "entries": [
+                {
+                  "title": "Fair Treatment for the Women of Wales",
+                  "url": "https://ftww.org.uk/",
+                  "description": "Wales-only patient-led charity campaigning for improved endometriosis care and women's health equality",
+                  "added": "2026-11-14",
+                  "last_verified": null,
+                  "status": "ok",
+                  "tags": [],
+                  "og_title": null,
+                  "og_description": null
+                }
+              ]
+            },
+            {
+              "label": "Turkey",
+              "entries": [
+                {
+                  "title": "Endo Turkiye",
+                  "url": "https://endoturkiye.org/",
+                  "description": "Turkey's first endometriosis patient solidarity association providing awareness, education, and support",
+                  "added": "2026-11-14",
+                  "last_verified": null,
+                  "status": "ok",
+                  "tags": [],
+                  "og_title": null,
+                  "og_description": null
+                },
+                {
+                  "title": "Endometriozis ve Adenomyozis Dernegi",
+                  "url": "https://endometriozisdernegi.org/",
+                  "description": "Turkish NGO raising awareness about endometriosis and adenomyosis; published Turkey's clinical management guideline",
+                  "added": "2026-11-14",
+                  "last_verified": null,
+                  "status": "ok",
+                  "tags": [],
+                  "og_title": null,
+                  "og_description": null
+                }
+              ]
             }
           ],
           "group_style": "list"
@@ -3165,6 +3982,56 @@
               "tags": [],
               "og_title": null,
               "og_description": null
+            }
+          ],
+          "groups": [
+            {
+              "label": "Brazil",
+              "entries": [
+                {
+                  "title": "SBE - Sociedade Brasileira de Endometriose",
+                  "url": "https://www.sbendometriose.com.br/",
+                  "description": "Brazilian Society of Endometriosis promoting awareness, professional education, and patient outreach across Brazil",
+                  "added": "2026-11-14",
+                  "last_verified": null,
+                  "status": "ok",
+                  "tags": [],
+                  "og_title": null,
+                  "og_description": null
+                }
+              ]
+            },
+            {
+              "label": "Mexico",
+              "entries": [
+                {
+                  "title": "Endometriosis Mexico",
+                  "url": "https://endometriosismexico.com/",
+                  "description": "Mexican nonprofit with ~1,500 members and a Medical Council of 20 specialists; focuses on awareness and patient referral",
+                  "added": "2026-11-14",
+                  "last_verified": null,
+                  "status": "ok",
+                  "tags": [],
+                  "og_title": null,
+                  "og_description": null
+                }
+              ]
+            },
+            {
+              "label": "Argentina",
+              "entries": [
+                {
+                  "title": "Sociedad Argentina de Endometriosis",
+                  "url": "https://www.saendometriosis.com.ar/",
+                  "description": "Argentine professional society dedicated to improving quality of life for women with endometriosis through research and clinical practice",
+                  "added": "2026-11-14",
+                  "last_verified": null,
+                  "status": "ok",
+                  "tags": [],
+                  "og_title": null,
+                  "og_description": null
+                }
+              ]
             }
           ]
         }
@@ -3559,6 +4426,17 @@
           "url": "https://www.centerforendo.com/school-nurse-initiative",
           "description": "Center for Endometriosis Care program training school nurses to recognize Endometriosis symptoms in adolescents for earlier referral",
           "added": "2026-09-02",
+          "last_verified": null,
+          "status": "ok",
+          "tags": [],
+          "og_title": null,
+          "og_description": null
+        },
+        {
+          "title": "#Enzian Classification Explainer",
+          "url": "https://endometriose.app/en/endometriosis-classifications-rasrm-enzian-and-enzian/",
+          "description": "Accessible explainer of endometriosis classification systems including the 2021 #Enzian system for patients and clinicians",
+          "added": "2026-11-14",
           "last_verified": null,
           "status": "ok",
           "tags": [],
@@ -4088,6 +4966,134 @@
               "url": "https://www.jse-endo.org/",
               "description": "Japanese academic society for Endometriosis research, clinical guidelines, and continuing medical education",
               "added": "2026-09-02",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Dutch",
+          "entries": [
+            {
+              "title": "Thuisarts.nl - Endometriose",
+              "url": "https://www.thuisarts.nl/endometriose",
+              "description": "Dutch family medicine patient portal with evidence-based endometriosis information including symptoms, treatment, and fertility",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Polish",
+          "entries": [
+            {
+              "title": "Medycyna Praktyczna - Endometrioza",
+              "url": "https://www.mp.pl/pacjent/ginekologia/choroby/88290,endometrioza",
+              "description": "Authoritative Polish medical reference providing patient-facing endometriosis information",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Norwegian",
+          "entries": [
+            {
+              "title": "Helsenorge.no - Endometriose",
+              "url": "https://www.helsenorge.no/sykdom/underliv/endometriose/",
+              "description": "Norway's national public health portal page on endometriosis maintained by the national competence centre",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Korean",
+          "entries": [
+            {
+              "title": "KDCA National Health Portal - Endometriosis",
+              "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6283",
+              "description": "Official Korean government health information page on endometriosis covering definition, symptoms, diagnosis, and treatment",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Chinese",
+          "entries": [
+            {
+              "title": "WHO Endometriosis Fact Sheet (Chinese)",
+              "url": "https://www.who.int/zh/news-room/fact-sheets/detail/endometriosis",
+              "description": "World Health Organization's official Chinese-language endometriosis fact sheet covering prevalence, symptoms, and impact",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Hindi",
+          "entries": [
+            {
+              "title": "MSD Manual - Endometriosis (Hindi)",
+              "url": "https://www.msdmanuals.com/hi/home/women-s-health-issues/endometriosis/endometriosis",
+              "description": "MSD (Merck) Manual consumer version in Hindi; comprehensive endometriosis information including causes, stages, and treatment",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Turkish",
+          "entries": [
+            {
+              "title": "Endo Turkiye - Endometriozis Bilgilendirme",
+              "url": "https://endoturkiye.org/",
+              "description": "Turkey's first endometriosis patient solidarity association providing awareness and education in Turkish",
+              "added": "2026-11-14",
+              "last_verified": null,
+              "status": "ok",
+              "tags": [],
+              "og_title": null,
+              "og_description": null
+            }
+          ]
+        },
+        {
+          "label": "Swedish",
+          "entries": [
+            {
+              "title": "ESHRE Endometriosis Patient Guideline (Swedish)",
+              "url": "https://www.eshre.eu/-/media/sitecore-files/Guidelines/Endometriosis/ESHRE-ENDOMETRIOS-patient-Guideline_SVENSKA.pdf",
+              "description": "Official Swedish translation of the ESHRE patient guideline, translated by Endometriosforeningen Sverige",
+              "added": "2026-11-14",
               "last_verified": null,
               "status": "ok",
               "tags": [],

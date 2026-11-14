@@ -188,6 +188,6 @@ Puo essere progressiva senza trattamento, ma questo non e universale. La menopau
 <details>
 <summary>Quale supporto e disponibile per le persone con endometriosi?</summary>
 
-Comunita online, organizzazioni di advocacy, risorse per la salute mentale e gruppi di supporto tra pari. Consulta [Educazione e Comunita](/education/) e [Supporto e Advocacy](/resources/).
+Comunita online, organizzazioni di advocacy, risorse per la salute mentale e gruppi di supporto tra pari. Consulta [Educazione e Comunita](/education/) per l'elenco completo.
 
 </details>
