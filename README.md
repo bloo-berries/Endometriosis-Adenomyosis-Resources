@@ -263,6 +263,8 @@ This resource list is packed with expert advice, community support, and the late
   - First state-supported multi-institutional Endometriosis program with 2,000+ biospecimen biorepository using single-cell sequencing and spatial omics
 - [Endo Lab - Research Portal](https://endolab.net/research/)
   - Curated research corpus aggregating 386,000+ Endometriosis and adenomyosis papers from PubMed, OpenAlex, ClinicalTrials.gov, ICTRP, and NIH RePORTER. Offers hybrid/keyword/semantic search modes, study-type filters, and one-click citation export
+- [Second Opinion](https://second-opinion-eta.vercel.app/)
+  - Free tool that reads your history against a fixed set of adenomyosis sources and writes a cited brief to bring to an appointment. *AI-generated, not medical advice, and not yet reviewed by a clinician*
 
 ## Therapeutic Treatments
 
