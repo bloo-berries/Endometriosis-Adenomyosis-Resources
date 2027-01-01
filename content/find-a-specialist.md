@@ -126,7 +126,7 @@ Use these questions when evaluating a new doctor. You can also bring this list t
 - [Perplexity.ai](https://www.perplexity.ai/) -- General-purpose AI search engine; useful for researching symptoms and treatment options, but not endo-specific
 - [FEMaLe](https://findingendometriosis.eu/inovation/ai/) -- Augmented Reality application for Endometriosis
 - [Endometriosis Subtyping study](https://Github.com/Setia-Verma-Lab/endometriosis_subtyping) -- Genetic association via unsupervised clustering of clinical subtypes
-- [Second Opinion](https://second-opinion-eta.vercel.app/) -- Free tool that reads your history against a fixed set of adenomyosis sources and writes a cited brief to bring to an appointment. *AI-generated, not medical advice, and not yet reviewed by a clinician*
+- [Take Me To Your Appointment](https://takemetoyourappointment.com/) -- Free tool that reads your history against a fixed set of adenomyosis sources and writes a cited brief to bring to an appointment. *AI-generated, not medical advice, and not yet reviewed by a clinician*
 
 </details>
 
