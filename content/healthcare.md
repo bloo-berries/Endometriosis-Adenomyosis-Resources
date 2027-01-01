@@ -55,13 +55,14 @@ keywords: ["Endometriosis specialist", "adenomyosis doctor", "diagnostic tools",
 </details>
 
 <details>
-<summary>AI-Enabled Platforms and Research (5 platforms)</summary>
+<summary>AI-Enabled Platforms and Research (6 platforms)</summary>
 
 - [Scanvio](https://www.scanvio.com/) -- Faster Endometriosis diagnosis with AI-augmented ultrasound
 - [IMAGEENDO](https://imagendo.org.au/about/) -- Reducing diagnostic delay through imaging
 - [Perplexity.ai](https://www.perplexity.ai/) -- Conversational search engine using LLMs
 - [FEMaLe](https://findingendometriosis.eu/inovation/ai/) -- Augmented Reality application for Endometriosis
 - [Endometriosis Subtyping study](https://Github.com/Setia-Verma-Lab/endometriosis_subtyping) -- Genetic association via unsupervised clustering of clinical subtypes
+- [Take Me To Your Appointment](https://takemetoyourappointment.com/) -- Free tool that reads your history against a fixed set of adenomyosis sources and writes a cited brief to bring to an appointment. *AI-generated, not medical advice, and not yet reviewed by a clinician*
 
 </details>
 
